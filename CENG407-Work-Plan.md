@@ -1,1 +1,2 @@
+![Project Work Plan](https://imgur.com/qROMbfz)
 [CENG407 Link to Work Plan](https://docs.google.com/spreadsheets/d/e/2PACX-1vSj0kLEf9GjRc4mHBGqMHhSl1CvU8chBJh3F5SKuaiJvbzgVJiLj4D5py_stoeOfqSoPH8ISaj4GSIe/pub?output=pdf)
