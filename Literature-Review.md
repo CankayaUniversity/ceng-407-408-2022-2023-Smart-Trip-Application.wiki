@@ -1,9 +1,9 @@
 ##  CONTENTS
 
 ***
-> Abstract
-
 > Öz
+
+> Abstract
 
 > Introduction
 
@@ -20,22 +20,23 @@
 
 ***
 
+## ÖZ
+
+> Yolda kullanılabilir, temiz ve müsait tuvaletler bulmak, özellikle kadınlar, çocuklar ve yaşlılar olmak üzere günlük taşıtlar için büyük bir zorluktur ve genellikle bir sağlık ve güvenlik sorunudur. Ayrıca dışarıda tuvalete gidememe fobisi olarak tanımlanan 'tuvalet kaygısı' günümüzde maalesef hala birçok insanı rahatsız etmektedir. Mayo Clinic'e göre, tuvalet krizi geçirmek uykunuzun kalitesini etkileyebilir, bu da seyahat etmenizi zorlaştırabilir ve hatta sosyal fobiye neden olabilir. Bu durum göz önünde bulundurularak, bu proje, belirli bir aralıktaki diğer kullanıcılar tarafından sağlanan temizlik, doluluk vb. kriterlere göre derecelendirmelerle birlikte mevcut tuvalet olanaklarını gösterecek bir mobil uygulama geliştirmeyi amaçlamaktadır. Bu yazımızda tuvalet uygulamalarının önemini, kullanacağımız araçların arkasındaki mantığı, ilgili çalışmaları ve arka planlarını inceliyor ve tartışıyoruz.
+Ayrıca, en popüler iki mobil uygulama platformu olan Android ve iOS'u araştırıyoruz.
+
+> Anahtar Kelimeler: Ionic, Java, Angular, Mobil Uygulama, Google Haritalar
+
 ##  ABSTRACT
 
 
 
 > Finding usable, clean, and available restrooms on the road is a major challenge for daily commuters, particularly women, children, and the elderly, and is commonly a health and security concern.[1] In addition, the 'WC anxiety', which is described as the phobia of not being able to go to the toilet outside, unfortunately still troubles many people today. According to Mayo Clinic, having a WC crisis can affect the quality of your sleep, which can make it difficult for you to travel and even cause a social phobia.[2] Considering these situations, this project aims to develop a mobile application that will display available restroom facilities along with ratings based on criteria such as cleanliness, occupancy, etc. provided by other users within a given range. In this article, we examine and discuss the significance of restroom applications, the rationale behind the tools we will use, and related works and their backgrounds. Furthermore, we survey the two most popular mobile application platforms, Android and iOS.
 
-> Keywords: Ionic, Java, Angular, Mobile Application, Google Maps …
+> Keywords: Ionic, Java, Angular, Mobile Application, Google Maps
 
 
 
-## ÖZ
-
-> Yolda kullanılabilir, temiz ve müsait tuvaletler bulmak, özellikle kadınlar, çocuklar ve yaşlılar olmak üzere günlük taşıtlar için büyük bir zorluktur ve genellikle bir sağlık ve güvenlik sorunudur. Ayrıca dışarıda tuvalete gidememe fobisi olarak tanımlanan 'tuvalet kaygısı' günümüzde maalesef hala birçok insanı rahatsız etmektedir. Mayo Clinic'e göre, tuvalet krizi geçirmek uykunuzun kalitesini etkileyebilir, bu da seyahat etmenizi zorlaştırabilir ve hatta sosyal fobiye neden olabilir. Bu durum göz önünde bulundurularak, bu proje, belirli bir aralıktaki diğer kullanıcılar tarafından sağlanan temizlik, doluluk vb. kriterlere göre derecelendirmelerle birlikte mevcut tuvalet olanaklarını gösterecek bir mobil uygulama geliştirmeyi amaçlamaktadır. Bu yazımızda tuvalet uygulamalarının önemini, kullanacağımız araçların arkasındaki mantığı, ilgili çalışmaları ve arka planlarını inceliyor ve tartışıyoruz.
-Ayrıca, en popüler iki mobil uygulama platformu olan Android ve iOS'u araştırıyoruz.
-
-> Anahtar Kelimeler: İyonik, Java, Angular, Mobil Uygulama, Google Haritalar…
 
 ##  1. INTRODUCTION 
 
@@ -86,6 +87,17 @@ https://ieeexplore.ieee.org/abstract/document/761757
 https://apps.apple.com/us/app/flush-toilet-finder-map/id955254528
 
 https://play.google.com/store/apps/details?id=toilet.samruston.com.toilet&hl=en_US&gl=US&pli=1
+
+
+
+
+
+
+
+
+
+
+
 
 
 
