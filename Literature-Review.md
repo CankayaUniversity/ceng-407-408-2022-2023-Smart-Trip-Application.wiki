@@ -194,8 +194,7 @@ It can be listed as Restaurants, Home Service, Auto Repair, Dry Cleaning, Phone 
 ### 4.4 Tuvaletler Bulucu
 > Tuvaletler bulucu is a free to use application in the Play Store for Android devices. The app currently has more than 100.000 downloads while having a rate 2 out of 5 which is a sign of a bad user experience. The app uses Google Maps API to show available locations and toilets on the map.While the application interface is looking great, the app is asking user to report a toilet place. User must report the toilet with his e-mail, toilet location and optional comment. Then the report is sent for reviewing, no other information is asked to user, just the location and e-mail is required to report an available toilet. Also, maybe because lack of the reviewing phase or data collection, there are limited places with toilet according to the app in the capital city of Turkey, Ankara. That points to the rating of the app which is relatively low compared to the other apps on Play Store, because the app isn't useful or effective at all.
 
-![Tuvaletler bulucu](https://user-images.githubusercontent.com/57957472/201452368-9232ecf8-77f8-4888-855d-36c72d2de84a.jpeg)
-
+![toilet](https://user-images.githubusercontent.com/57957472/201465135-f7b8f87d-3f8e-4172-8f69-70616c5e3385.png)
 
 ## 5. CONCLUSION
 
