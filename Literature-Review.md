@@ -199,6 +199,7 @@ It can be listed as Restaurants, Home Service, Auto Repair, Dry Cleaning, Phone 
 
 ## 5. CONCLUSION
 
+There are numerous examples of toilet finder applications available on the market. However, the goal of this project is for users to be able to access a wealth of information about specific features, such as the quality/availability of toilet paper, soap, and so on, and to make decisions based on the comments made by other users. At the same time, mobile application development tools will be used, and we hope to create an easy and useful user interface. As a result, we hope that passengers will be able to enter the toilet of their choice and choose based on their own criteria in a comfortable manner during their journey.
 
 ## 6. REFERENCES
 [1] Clement Serao, "WaterAid launched an innovative app launched to easily locate public toilets across Bangladesh", https://www.wateraid.org/bd/media/wateraid-launched-an-innovative-app-launched-to-easily-locate-public-toilets-across, 2018.
