@@ -64,7 +64,10 @@ The organization of this document reflects what the relevant technologies are th
 > Yelp is a publicly traded American company headquartered in San Francisco, California. The company has developed the Yelp.com website and Yelp mobile app, which publishes crowdsourced reviews of businesses. Once you access your Yelp location service, select any category and list things close to you on maps with a high rating. There is an option to comment on anything in the categories. and users can see previously made comments. To give a few examples of the categories in this mobile application, which shows almost everything nearby according to the location of the users:
 It can be listed as Restaurants, Home Service, Auto Repair, Dry Cleaning, Phone Repair, Bars, Hair Salons, Gyms, Massage, and Shopping. Users can sign up with their Facebook, google, apple, or e-mail accounts. The database of the application includes countries other than the United States, and the Apple App Store and Google Play for Android and IOS devices provide free downloads of the application.
 
-### 4.4
+### 4.4 Tuvaletler Bulucu
+> Tuvaletler bulucu is a free to use application in the Play Store for Android devices. The app currently has more than 100.000 downloads while having a rate 2 out of 5 which is a sign of a bad user experience. The app uses Google Maps API to show available locations and toilets on the map.While the application interface is looking great, the app is asking user to report a toilet place. User must report the toilet with his e-mail, toilet location and optional comment. Then the report is sent for reviewing, no other information is asked to user, just the location and e-mail is required to report an available toilet. Also, maybe because lack of the reviewing phase or data collection, there are limited places with toilet according to the app in the capital city of Turkey, Ankara. That points to the rating of the app which is relatively low compared to the other apps on Play Store, because the app isn't useful or effective at all.
+
+![Tuvaletler bulucu](https://user-images.githubusercontent.com/57957472/201450914-28e499f8-3395-4411-b8ff-12a8971b950a.jpeg)
 
 ## 5. CONCLUSION
 
@@ -87,6 +90,8 @@ https://ieeexplore.ieee.org/abstract/document/761757
 https://apps.apple.com/us/app/flush-toilet-finder-map/id955254528
 
 https://play.google.com/store/apps/details?id=toilet.samruston.com.toilet&hl=en_US&gl=US&pli=1
+
+https://play.google.com/store/apps/details?id=de.pnpq.toiletlocator
 
 
 
