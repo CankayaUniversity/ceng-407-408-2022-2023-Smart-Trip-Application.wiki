@@ -59,10 +59,8 @@ The problem of finding the best path or route between two places with a single c
 ![image](https://user-images.githubusercontent.com/57957472/201452977-2a1ea59a-aa11-4c1b-b828-3d80972a4bf9.png)
 Djikstra used this property in the opposite direction i.e we overestimate the distance of each vertex from the starting vertex. Then we visit each node and its neighbors to find the shortest subpath to those neighbors. The algorithm uses a greedy approach in the sense that we find the next best solution hoping that the end result is the best solution for the whole problem.[6]
 
-Pseudocode for Dijkstra’s algorithm[6]
 
-
-`
+` Pseudocode for Dijkstra’s algorithm[6]
 
      function dijkstra(G, S)
 
@@ -98,8 +96,7 @@ Pseudocode for Dijkstra’s algorithm[6]
 
 `
 
-
-  Pseudocode for A* algorithm[7]
+Pseudocode for A* algorithm[7]
 
 1. Let P = starting point.
 
