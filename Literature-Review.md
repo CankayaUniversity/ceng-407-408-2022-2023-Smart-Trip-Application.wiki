@@ -94,44 +94,44 @@ Djikstra used this property in the opposite direction i.e we overestimate the di
 ### 3.2 A* Algorithm
 >The A* search algorithm is generally regarded as the de facto standard in-game pathfinding. It was first described in 1968 by Peter Hart, Nils Nilsson, and Bertram Raphael. For every node in the graph, A* maintains three values: f(x), g(x), and h(x). g(x) is the distance, or cost, from the initial node to the node currently being examined. h(x) is an estimate or heuristic distance from the node being examined to the target. The value of g(x) is the distance from the initial node to the current node through all previous nodes traversed to get to that point. Therefore if A* is examining node C as a possible next step in the path after traversing node B, then the g(x) value of node C is equal to the distance from the origin A to node B, plus the distance from node B to node C. This makes the g(x) value for a given node equal to the actual distance required to travel from the origin to that node, through all preceding nodes. h(x) is an estimate of the distance from the current node to the node located at the target. f(x) is the sum of g(x) and h(x). A* also maintains an “open list,” which is a list of all unvisited nodes, and a “closed list,” or a list of visited nodes. At the beginning of the search, all nodes are on the open list, and the initial node is marked as current. The values of g(x), h(x), and f(x) are calculated for each of its neighbors. If the new f(x) value of a node being examined is less than the previous f(x) value for that node, the new f value replaces the old f value. The current node is moved from the open list to the closed list, the neighbor node with the lowest f(x) value is marked as the new current node, and the process repeats until the target is added to the closed list, or there are no more nodes on the open list.[5]
 
-`
-
 Pseudocode for A* algorithm[7]
 
-1. Let P = starting point.
+`
+    
+    1. Let P = starting point.
 
-2. Assign f, g, and h values to P.
+    2. Assign f, g, and h values to P.
 
-3. Add P to the Open list. At this point, P is the only node on the Open list.
+     3. Add P to the Open list. At this point, P is the only node on the Open list.
 
-4. Let B = the best node from the Open list (i.e. the node that has the lowest f-value).
+      4. Let B = the best node from the Open list (i.e. the node that has the lowest f-value).
 
-a. If B is the goal node, then quit – a path has been found.
+        a. If B is the goal node, then quit – a path has been found.
 
-b. If the Open list is empty, then quit – a path cannot be found
+        b. If the Open list is empty, then quit – a path cannot be found
+ 
+       5. Let C = a valid node connected to B.
 
-5. Let C = a valid node connected to B.
+       a. Assign f, g, and h values to C.
 
-a. Assign f, g, and h values to C.
+       b. Check whether C is on the Open or Closed list.
 
-b. Check whether C is on the Open or Closed list.
+         i. If so, check whether the new path is more efficient (i.e. has a lower f-value).
 
-i. If so, check whether the new path is more efficient (i.e. has a lower f-value).
+       1. If so update the path.
 
-1. If so update the path.
+        ii. Else, add C to the Open list.
 
-ii. Else, add C to the Open list.
+       c. Repeat step 5 for all valid children of B.
 
-c. Repeat step 5 for all valid children of B.
-
-6. Repeat from step 4.
+        6. Repeat from step 4.
 `
 
 ### 3.3 Breadth First Search
 >Breadth-first search (BFS) is an algorithm for searching a tree data structure for a node that satisfies a given property. It starts at the tree root and explores all nodes at the present depth prior to moving on to the nodes at the next depth level. Extra memory, usually a queue, is needed to keep track of the child nodes that were encountered but not yet explored.[8]
 
 `
-
+    
     Pseudocode for Breadth First Search[o]
 
      create a queue Q
@@ -151,7 +151,8 @@ c. Repeat step 5 for all valid children of B.
 Pseudocode for Bellman-ford algorithm[10]
 
 `
-Bellman-Ford(int v)
+    
+    Bellman-Ford(int v)
 
 	d[i] = inf for each vertex i
 
