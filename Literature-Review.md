@@ -150,17 +150,29 @@ c. Repeat step 5 for all valid children of B.
 
 Pseudocode for Bellman-ford algorithm[10]
 
-`Bellman-Ford(int v)
+`
+Bellman-Ford(int v)
+
 	d[i] = inf for each vertex i
+
 	d[v] = 0
+
 	for step = 1 to n
+
 		for all edges like e
+
 			i = e.first // first end
+
 			j = e.second // second end
+
 			w = e.weight
+
 			if d[j] > d[i] + w
+
 				if step == n
+
 					then return "Negative cycle found"
+
 				d[j] = d[i] + w`
 
 ### 3.5 Floyd-Warshall Algorithm
@@ -168,17 +180,27 @@ Pseudocode for Bellman-ford algorithm[10]
 
 Pseudocode for Floyd-Warshall algorithm
 
-`for i = 1 to N
-   for j = 1 to N
-      if there is an edge from i to j
-         dist[0][i][j] = the length of the edge from i to j
-      else
-         dist[0][i][j] = INFINITY
-for k = 1 to N
-   for i = 1 to N
-      for j = 1 to N
-         dist[k][i][j] = min(dist[k-1][i][j], dist[k-1][i][k] + dist[k-1][k][j])
 `
+    
+    for i = 1 to N
+
+      for j = 1 to N
+
+         if there is an edge from i to j
+
+            dist[0][i][j] = the length of the edge from i to j
+
+         else
+
+            dist[0][i][j] = INFINITY
+
+    for k = 1 to N
+
+      for i = 1 to N
+ 
+         for j = 1 to N
+
+           dist[k][i][j] = min(dist[k-1][i][j], dist[k-1][i][k] + dist[k-1][k][j])`
 
 ## 4. RELATED WORKS
 ### 4.1  SitOrSquat: Restroom Finder
