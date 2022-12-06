@@ -23,5 +23,5 @@
 ***
 
 ### Links 
-> * [Constantly updated work plan](https://docs.google.com/spreadsheets/d/1OS4JeJ3lSZCJMEdpg03wOm8Tn4W1zhGLGlerUC7p2as/edit?usp=sharing)
+> * [Constantly updated project work plan](https://docs.google.com/spreadsheets/d/1OS4JeJ3lSZCJMEdpg03wOm8Tn4W1zhGLGlerUC7p2as/edit?usp=sharing)
 
