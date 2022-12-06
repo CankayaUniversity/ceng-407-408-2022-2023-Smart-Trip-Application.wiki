@@ -12,10 +12,16 @@
 
 
 ### Advisor
-> [Dr. Instructor Gül TOKDEMİR](http://www.cankaya.edu.tr/akademik_birimler/cv/Dr.%C3%96%C4%9Fr.%C3%9CyesiG%C3%BClTOKDEM%C4%B0R.html)
+>*  [Dr. Instructor Gül TOKDEMİR](http://www.cankaya.edu.tr/akademik_birimler/cv/Dr.%C3%96%C4%9Fr.%C3%9CyesiG%C3%BClTOKDEM%C4%B0R.html)
 
 
 ***
 ### Contents
 > * [Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/CENG407-Work-Plan)
 > * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/Literature-Review)
+
+***
+
+### Links 
+> * [Constantly updated work plan](https://docs.google.com/spreadsheets/d/1OS4JeJ3lSZCJMEdpg03wOm8Tn4W1zhGLGlerUC7p2as/edit?usp=sharing)
+
