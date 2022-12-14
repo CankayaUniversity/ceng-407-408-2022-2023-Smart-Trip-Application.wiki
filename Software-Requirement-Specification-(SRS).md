@@ -28,9 +28,13 @@
  >3.REQUIREMENTS SPECIFICATION
 
 > 3.1 External Interface Requirements
+
 > 3.1.1 User Interface
+
 > 3.1.2 Hardware Interface
+
 > 3.1.3 Software Interface
+
 > 3.1.4 Communication Interface
 
 ***
