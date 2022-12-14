@@ -59,7 +59,10 @@ Various aspects of the project will be discussed in this section.
 | Pathfinding | Drawing the shortest path between two points with a computer application. |
 | Ionic | It is an open-source framework for mobile applications based on HTML5. |
 | SRS | Software Requirements Specifications |
-| User interface (UI)
+| User interface (UI) | The component of a software application that the user can see and interact with. |
+| Android | An open source and free mobile operating system based on Linux, developed for use on mobile devices and mobile phones. |
+| iOS | Apple's mobile operating system originally developed for the iPhone but later used on the iPod touch and iPad. |
+| IEEE | Institute of Electrical and Electronics Engineers |
 ***
 ## 3.REQUIREMENTS SPECIFICATION
 ## 3.1 External Interface Requirements
