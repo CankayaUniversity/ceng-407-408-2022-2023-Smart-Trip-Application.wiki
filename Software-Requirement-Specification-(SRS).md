@@ -25,7 +25,7 @@
 
 > 2.5 Assumptions and dependencies
 
->3.REQUIREMENTS SPECIFICATION
+>3. REQUIREMENT SPECIFICATION 
 
 > 3.1 External Interface Requirements
 
