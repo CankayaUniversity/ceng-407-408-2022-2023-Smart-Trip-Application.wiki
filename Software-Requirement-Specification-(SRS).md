@@ -27,6 +27,12 @@
 
  >3.REQUIREMENTS SPECIFICATION
 
+> 3.1 External Interface Requirements
+> 3.1.1 User Interface
+> 3.1.2 Hardware Interface
+> 3.1.3 Software Interface
+> 3.1.4 Communication Interface
+
 ***
 ## 1. INTRODUCTION
 
@@ -38,3 +44,24 @@ Our application will maximize the travel experience for users and provide a heal
 ## 1.1 Purpose 
 
 The aim of this project is to develop a smart system that aims to enable users to reach their basic needs as soon as possible during the journey and to integrate this system into the mobile application. Thanks to this mobile application, people will be able to meet their own needs as soon as possible and thus reach happy and comfortable travel planning. Thanks to the location information requested from the users, the mobile application detects where the user is and offers two different solutions to the user according to the final destination. The user can choose the solution determined by the application according to the needs of the user. If the user wants the user can determine his/her own path, while the application shows the needs on the map according to the choices made by the user. While making the project, pathfinding algorithms will be used and various software requirements will be utilized in order for the user to see an advanced application in the mobile application.
+
+***
+## 3.REQUIREMENTS SPECIFICATION
+## 3.1 External Interface Requirements
+## 3.1.1 User Interface
+
+The user interface of our application will be clear and user-friendly. This application can work on both IOS and Android based mobile devices. According to their location, users will be able to see the clean restrooms nearby or the places they have chosen without filtering from the map in the interface. Our users who want to start a trip will be able to see it on the map from the starting point to the ending point. Users will be able to add places that are not in the application, but actually exist, to the application by rating.
+
+## 3.1.2 Hardware Interface
+
+This application works on all mobile devices based on IOS and Android.
+
+## 3.1.3 Software Interface
+
+In our mobile application, it is written with Ionic, which is used with Angular.Js for the front end. HTML, CSS, JavaScript programming languages are mainly used in the development process of the application and Java is used for the back end.
+
+## 3.1.4 Communication Interface
+
+IOS and Android based mobile devices must have an internet connection in order for the application to reach places in locations.
+
+***
