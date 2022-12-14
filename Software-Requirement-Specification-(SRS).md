@@ -63,6 +63,22 @@ Various aspects of the project will be discussed in this section.
 | Android | An open source and free mobile operating system based on Linux, developed for use on mobile devices and mobile phones. |
 | iOS | Apple's mobile operating system originally developed for the iPhone but later used on the iPod touch and iPad. |
 | IEEE | Institute of Electrical and Electronics Engineers |
+
+## 2.3. User Characteristics
+## 2.3.1 Users
+- User must have an Internet and mobile phone and should know how to use it.
+- User can login and register.
+- User can see nearby toilets and their reviews.
+- User can rate the toilets they have used.
+
+## 2.3.2 Admin
+- Admin must have an Internet and mobile phone.
+- Admin can edit/delete reviews.
+- Admin must have a browser on a PC or similar smart device.
+- Admin must have the required computer skills.
+
+## 2.4. General Constraints and Assumptions
+
 ***
 ## 3.REQUIREMENTS SPECIFICATION
 ## 3.1 External Interface Requirements
