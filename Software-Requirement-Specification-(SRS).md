@@ -48,7 +48,18 @@ Our application will maximize the travel experience for users and provide a heal
 ## 1.1 Purpose 
 
 The aim of this project is to develop a smart system that aims to enable users to reach their basic needs as soon as possible during the journey and to integrate this system into the mobile application. Thanks to this mobile application, people will be able to meet their own needs as soon as possible and thus reach happy and comfortable travel planning. Thanks to the location information requested from the users, the mobile application detects where the user is and offers two different solutions to the user according to the final destination. The user can choose the solution determined by the application according to the needs of the user. If the user wants the user can determine his/her own path, while the application shows the needs on the map according to the choices made by the user. While making the project, pathfinding algorithms will be used and various software requirements will be utilized in order for the user to see an advanced application in the mobile application.
-
+***
+## 2. General Description
+Various aspects of the project will be discussed in this section.
+## 2.1 Product Perspective
+## 2.2. Glossary
+| TERM| DEFINITION |
+| --- | --- |
+| Mobile Application | A software application developed particularly to run on mobile devices rather than desktop or laptop computers, such as smartphones and tablets. |
+| Pathfinding | Drawing the shortest path between two points with a computer application. |
+| Ionic | It is an open-source framework for mobile applications based on HTML5. |
+| SRS | Software Requirements Specifications |
+| User interface (UI)
 ***
 ## 3.REQUIREMENTS SPECIFICATION
 ## 3.1 External Interface Requirements
