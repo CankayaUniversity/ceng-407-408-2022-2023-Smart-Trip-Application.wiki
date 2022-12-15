@@ -39,6 +39,20 @@
 
 >  3.2 FUNCTİONAL REQUİREMENTS
 
+> 3.2.1 Use Case Diagrams
+
+> 3.2.2 Use Cases
+
+> 3.2.2.1 Register
+
+> 3.2.2.2 Login
+
+> 3.2.2.3 Forgot Password
+
+> 3.2.2.4 Enable Location
+
+> 3.2.2.5 Start Trip
+
 ***
 ## 1. INTRODUCTION
 
@@ -103,3 +117,47 @@ In our mobile application, it is written with Ionic, which is used with Angular.
 IOS and Android based mobile devices must have an internet connection in order for the application to reach places in locations.
 
 ***
+## 3.2 FUNCTİONAL REQUİREMENTS
+## 3.2.1 Use Case Diagrams
+
+![image](https://user-images.githubusercontent.com/101476251/207968105-4a8ac34c-c2ea-450f-a016-2c93471e4b1a.png)
+
+![image](https://user-images.githubusercontent.com/101476251/207967962-87a02a74-a4a5-4035-b4ac-53d25b99e405.png)
+
+![image](https://user-images.githubusercontent.com/101476251/207968022-2dc02e30-4889-4c10-b756-7d0df7653147.png)
+
+## 3.2.2 Use Cases
+
+3.2.2.1 Register
+
+![image](https://user-images.githubusercontent.com/101476251/207969396-fe7b0c25-c87d-42f4-b3d2-47217861f4e1.png)
+
+
+3.2.2.2 Login
+
+![image](https://user-images.githubusercontent.com/101476251/207968817-24d61c81-d95d-4b41-b3b4-27237c8f5513.png)
+
+3.2.2.3 Forgot Password
+
+![image](https://user-images.githubusercontent.com/101476251/207968910-71c2cb50-a905-4d8c-bd88-18dfc0a0b508.png)
+
+3.2.2.4 Enable Location
+
+![image](https://user-images.githubusercontent.com/101476251/207969577-f5213270-39c3-4c5b-a1ce-a26f40dfb8fb.png)
+
+3.2.2.5 Start Trip
+
+![image](https://user-images.githubusercontent.com/101476251/207969824-b1b2b09e-022f-4c2d-ba5a-9d721fbff485.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
