@@ -3,9 +3,8 @@
 ###  PROJECT WORK PLAN 
 
 
-![workplan](https://user-images.githubusercontent.com/79934790/201525327-0f685db1-7cd4-4b88-9a6e-6ad5f1577445.PNG)
+![work_plan_upd](https://user-images.githubusercontent.com/101476251/207905694-2a3319f3-a1bc-4b56-ad86-9cdf2edd3c92.JPG)
 
-[CENG 407 - Project Work Plan.pdf](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/files/9997383/CENG.407.-.Project.Work.Plan.pdf)
 
 
 ***
