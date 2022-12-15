@@ -54,6 +54,8 @@ The aim of this project is to develop a smart system that aims to enable users t
 ## 2. General Description
 Various aspects of the project will be discussed in this section.
 ## 2.1 Product Perspective
+This system consists of a mobile application and this mobile application will be used to see the toilets between the current and destination locations and their evaluations by the users. To determine the user's location, the mobile application will need to connect with a GPS application on the phone, which will then communicate with an actual GPS device. The position of the user and the restrooms, as well as the distance between them, will be provided by the GPS to the mobile application. Additionally, because this product is data-driven, it will require a place to store the data. A database will be utilized for that. In this project, Ionic and Java software tools and Google Maps library will be used.
+
 ## 2.2. Glossary
 | TERM| DEFINITION |
 | --- | --- |
