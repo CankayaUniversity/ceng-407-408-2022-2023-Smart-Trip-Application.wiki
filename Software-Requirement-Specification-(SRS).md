@@ -53,6 +53,16 @@
 
 > 3.2.2.5 Start Trip
 
+> 3.2.2.6 Authentication
+
+> 3.2.2.7 Check Location Permission
+
+> 3.2.2.8 Add Rating
+
+> 3.2.2.9 Update Rating
+
+> 3.2.2.10 Show Location
+
 ***
 ## 1. INTRODUCTION
 
