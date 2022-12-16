@@ -168,6 +168,27 @@ IOS and Android based mobile devices must have an internet connection in order f
 
 ![image](https://user-images.githubusercontent.com/101476251/207969824-b1b2b09e-022f-4c2d-ba5a-9d721fbff485.png)
 
+3.2.2.6 Authentication
+
+![uc-6](https://user-images.githubusercontent.com/79934790/207991938-3673a61d-444e-4cfc-94b3-1bca31a8de72.PNG)
+
+3.2.2.7 Check Location Permission
+
+![uc-7](https://user-images.githubusercontent.com/79934790/207991985-4226e03a-36a1-4980-937f-9e1e1a6e975a.PNG)
+
+3.2.2.8 Add Rating
+
+![uc-8](https://user-images.githubusercontent.com/79934790/207992011-2defafee-4cd5-40c7-af19-279313780593.PNG)
+
+3.2.2.9 Update Rating
+
+![uc-9](https://user-images.githubusercontent.com/79934790/207992030-9fb3da38-5397-4c92-be0c-16eecc2cf5a2.PNG)
+
+3.2.2.10 Show Location
+
+![uc-10](https://user-images.githubusercontent.com/79934790/207992044-b607ab9f-c9db-436b-92b5-629f4768062d.PNG)
+
+
 
 
 
