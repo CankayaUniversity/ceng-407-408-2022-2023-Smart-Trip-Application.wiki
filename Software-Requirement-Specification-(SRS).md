@@ -136,7 +136,7 @@ In our mobile application, it is written with Ionic, which is used with Angular.
 IOS and Android based mobile devices must have an internet connection in order for the application to reach places in locations.
 
 ***
-## 3.2 FUNCTİONAL REQUİREMENTS
+## 3.2 Functional Requirements
 ## 3.2.1 Use Case Diagrams
 
 ![image](https://user-images.githubusercontent.com/101476251/207968105-4a8ac34c-c2ea-450f-a016-2c93471e4b1a.png)
@@ -188,11 +188,36 @@ IOS and Android based mobile devices must have an internet connection in order f
 
 ![uc-10](https://user-images.githubusercontent.com/79934790/207992044-b607ab9f-c9db-436b-92b5-629f4768062d.PNG)
 
+3.2.2.11 Suggest Location
 
+![image](https://user-images.githubusercontent.com/57957472/208136645-707b8aa5-3f43-4cd7-8193-ab4cf6d03971.png)
 
+3.2.2.12 Check Location Suggestion
 
+![image](https://user-images.githubusercontent.com/57957472/208136542-d300c1ff-d5f2-4a5f-8d76-40be21cf03f6.png)
 
+3.2.2.13 Add Location
 
+![image](https://user-images.githubusercontent.com/57957472/208136393-d28a7858-1b6e-4068-b3bb-cf3fc33f6e05.png)
+
+3.2.2.14 Search Location
+
+![image](https://user-images.githubusercontent.com/57957472/208135609-2a210f00-7810-444e-9aa7-dbdb1b4020a6.png)
+
+***
+## 3.3 Non-Functional Requirements
+
+This section includes non-functional requirements of the project.
+
+***
+
+## 3.3.1 Performance Requirements 
+
+![image](https://user-images.githubusercontent.com/57957472/208135503-cce46c0f-3ad0-402b-9a1d-2bec498809cd.png)
+
+## 3.3.2 Software Quality Attributes
+
+![image](https://user-images.githubusercontent.com/57957472/208136978-9a8391e8-22e7-4a9c-bd57-e19dc0eb1dd6.png)
 
 
 
