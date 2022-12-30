@@ -51,7 +51,7 @@ This software design document explains the Smart Trip Application architecture a
 
 ##  2. DESIGN APPROACH
 
-This section of the system design includes the system's architectural design, the definition of the problem, the technologies used, user interface design, and hardware design. It also includes diagrams such as Class Diagram, Activity Diagram, Sequence Diagram and Data Flow Diagram.
+This section of the system design includes the system's architectural design, the definition of the problem, the technologies used, user interface design. It also includes diagrams such as Class Diagram, Activity Diagram, Sequence Diagram and Data Flow Diagram.
 
 ##  2.1 Class Diagram
 
