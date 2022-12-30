@@ -67,10 +67,14 @@ This section of the system design includes the system's architectural design, th
 ![sign-in](https://user-images.githubusercontent.com/110225035/210086080-cfdb39be-0fd2-4b53-a92b-f83992e9cad6.png)
 > Figure 2.2.2.2 Sign In, Authentication, Forgot Password
 
-### 2.2.3 Add Rating
+### 2.2.3 Start Trip
+![activity vpd](https://user-images.githubusercontent.com/101476251/210104842-5dc3874b-8464-4d4d-a761-aaf7335561d1.jpg)
+> Figure 2.2.3.3 Enable Location, Start Trip
+
+### 2.2.4 Add Rating
 
 ![addRating-updateRating](https://user-images.githubusercontent.com/79934790/210092535-57781d4f-0184-4ad0-9b1b-6f3fb160ad7d.PNG)
-> Figure 2.2.3.3 Add Rating, Update Rating
+> Figure 2.2.4.4 Add Rating, Update Rating
 
 
 ##  2.3 Sequence Diagrams
@@ -94,4 +98,5 @@ This section of the system design includes the system's architectural design, th
 
 ![sequence](https://user-images.githubusercontent.com/79934790/210092649-bc086423-f710-4820-b67a-5dec155824fd.PNG)
 > Figure 2.3.4.1 Add Rating, Update Rating
+
 
