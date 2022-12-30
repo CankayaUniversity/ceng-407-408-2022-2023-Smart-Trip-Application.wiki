@@ -79,4 +79,7 @@ This section of the system design includes the system's architectural design, th
 ![sign in](https://user-images.githubusercontent.com/110225035/210086667-2fac111f-769b-4e15-8c12-29403451a2e5.png)
 > Figure 2.3.2.1 Sign In
 
+### 2.3.3 Forgot Password
 
+![seqforgotpass](https://user-images.githubusercontent.com/110225035/210086864-0d9ac23d-dbeb-4f1c-9258-5c0e7a62c019.png)
+> Figure 2.3.3.1 Forgot Password
