@@ -60,9 +60,12 @@ This section of the system design includes the system's architectural design, th
 ### 2.2.1 Register 
 
 ![register](https://user-images.githubusercontent.com/110225035/210085947-74493531-b549-4fb7-9a2f-58cc733eecda.png)
-
 > Figure 2.2.1.1 Register
 
+### 2.2.1 Sign In 
+
+![sign-in](https://user-images.githubusercontent.com/110225035/210086080-cfdb39be-0fd2-4b53-a92b-f83992e9cad6.png)
+> Figure 2.2.1.2 Sign In, Authentication, Forgot Password
 
 
 
