@@ -67,6 +67,12 @@ This section of the system design includes the system's architectural design, th
 ![sign-in](https://user-images.githubusercontent.com/110225035/210086080-cfdb39be-0fd2-4b53-a92b-f83992e9cad6.png)
 > Figure 2.2.2.2 Sign In, Authentication, Forgot Password
 
+### 2.2.3 Add Rating
+
+![addRating-updateRating](https://user-images.githubusercontent.com/79934790/210092535-57781d4f-0184-4ad0-9b1b-6f3fb160ad7d.PNG)
+> Figure 2.2.3.3 Add Rating, Update Rating
+
+
 ##  2.3 Sequence Diagrams
 
 ### 2.3.1 Register
@@ -83,3 +89,9 @@ This section of the system design includes the system's architectural design, th
 
 ![seqforgotpass](https://user-images.githubusercontent.com/110225035/210086864-0d9ac23d-dbeb-4f1c-9258-5c0e7a62c019.png)
 > Figure 2.3.3.1 Forgot Password
+
+### 2.3.4 Add Rating
+
+![sequence](https://user-images.githubusercontent.com/79934790/210092649-bc086423-f710-4820-b67a-5dec155824fd.PNG)
+> Figure 2.3.4.1
+
