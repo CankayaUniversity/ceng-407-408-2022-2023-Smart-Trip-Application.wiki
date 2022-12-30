@@ -78,15 +78,19 @@ This section of the system design includes the system's architectural design, th
 
 ### 2.2.11 Suggest Location
 ![image](https://user-images.githubusercontent.com/57957472/210110684-7a71709d-db15-4d69-9797-b0384204a0e9.png)
+> Figure 2.2.11 Suggest Location
 
 ### 2.2.12 Check Location Suggestion
 ![image](https://user-images.githubusercontent.com/57957472/210110692-6c836879-b415-42a6-9138-ad7253421209.png)
+> Figure 2.2.12 Check Location Suggestion
 
 ### 2.2.13 Add Location
 ![image](https://user-images.githubusercontent.com/57957472/210110810-d243ac95-c568-4678-b217-d5dda176e042.png)
+> Figure 2.2.12 Add Location
 
 ### 2.2.14 Search Location
 ![image](https://user-images.githubusercontent.com/57957472/210110821-315895a6-ea71-4f11-b24b-adfae5c0faf1.png)
+> Figure 2.2.12 Search Location
 
 ##  2.3 Sequence Diagrams
 
