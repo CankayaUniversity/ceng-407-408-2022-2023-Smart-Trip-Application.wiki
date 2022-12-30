@@ -93,5 +93,5 @@ This section of the system design includes the system's architectural design, th
 ### 2.3.4 Add Rating
 
 ![sequence](https://user-images.githubusercontent.com/79934790/210092649-bc086423-f710-4820-b67a-5dec155824fd.PNG)
-> Figure 2.3.4.1
+> Figure 2.3.4.1 Add Rating, Update Rating
 
