@@ -202,7 +202,7 @@ IOS and Android based mobile devices must have an internet connection in order f
 
 3.2.2.14 Search Location
 
-![image](https://user-images.githubusercontent.com/57957472/208135609-2a210f00-7810-444e-9aa7-dbdb1b4020a6.png)
+![image](https://user-images.githubusercontent.com/57957472/210109962-94c4569d-2f6f-49f8-8f1e-a4812f97965d.png)
 
 ***
 ## 3.3 Non-Functional Requirements
