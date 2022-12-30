@@ -11,7 +11,7 @@
 
 >  1.4. References
 
-> 2. DESIGN APPROACH
+>##  2. DESIGN APPROACH
 
 > 2.1 Class Diagram
 
