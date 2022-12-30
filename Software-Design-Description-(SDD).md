@@ -109,9 +109,15 @@ This section of the system design includes the system's architectural design, th
 ![seqforgotpass](https://user-images.githubusercontent.com/110225035/210086864-0d9ac23d-dbeb-4f1c-9258-5c0e7a62c019.png)
 > Figure 2.3.3.1 Forgot Password
 
-### 2.3.4 Add Rating
+### 2.3.4 Enable Location
+
+![Untitled](https://user-images.githubusercontent.com/101476251/210114915-a4f2aa97-3fb6-46de-ac97-19176464650a.jpg)
+
+> Figure 2.3.4.1 Enable Location, Start Trip
+
+### 2.3.5 Add Rating
 
 ![sequence](https://user-images.githubusercontent.com/79934790/210092649-bc086423-f710-4820-b67a-5dec155824fd.PNG)
-> Figure 2.3.4.1 Add Rating, Update Rating
+> Figure 2.3.5.1 Add Rating, Update Rating
 
 
