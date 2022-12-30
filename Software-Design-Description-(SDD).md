@@ -15,7 +15,7 @@
 | Sequence Diagram | Shows process interactions in the area of software engineering that are time-ordered. |
 | Class Diagram | A graphical notation for building and visualizing object-oriented systems. |
 | Software Design Description | A description of software created to facilitate analysis, planning, implementation, and decision-making. |
-| User Interface Design (UI) | The component of a software application that the user can see and interact with. |
+| User Interface Design | the technique designers use to construct interfaces in software or technological devices, focused on appearances or style. |
 | Android | An open source and free mobile operating system based on Linux, developed for use on mobile devices and mobile phones. |
 | iOS | Apple's mobile operating system originally developed for the iPhone but later used on the iPod touch and iPad. |
 | User | Someone that uses a product or service such as Smart Trip Application.|
