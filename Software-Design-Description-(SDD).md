@@ -57,5 +57,12 @@ This section of the system design includes the system's architectural design, th
 
 ##  2.2 Activity Diagrams
 
+### 2.2.1 Register 
+
+![register](https://user-images.githubusercontent.com/110225035/210085947-74493531-b549-4fb7-9a2f-58cc733eecda.png)
+
+> Figure 2.2.1.1 Register
+
+
 
 
