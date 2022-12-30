@@ -24,6 +24,8 @@
 
 ## 1.1. Purpose
 
+This software design document explains the Smart Trip Application architecture and system design. The primary goal of this document is to describe the technical vision for how the criteria in the SRS paper will be achieved. This contains the architectural aspects of the system as well as the operations that each module will conduct. The goal is to guide a design that any user reading this report may simply apply. This document's primary audience is users of Smart Trip Application, i.e. people who want to find a clean and reliable restroom when traveling.
+
 ## 1.2. Overview
 
 ## 1.3. Definitions And Acronyms, Abbreviations
