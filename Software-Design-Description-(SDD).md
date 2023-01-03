@@ -120,4 +120,7 @@ This section of the system design includes the system's architectural design, th
 ![sequence](https://user-images.githubusercontent.com/79934790/210092649-bc086423-f710-4820-b67a-5dec155824fd.PNG)
 > Figure 2.3.5.1 Add Rating, Update Rating
 
+### 2.3.11 Suggest Location
 
+![image](https://user-images.githubusercontent.com/57957472/210412110-78e5a6a8-b52d-43d9-af8c-533e0deb90ce.png)
+> Figure 2.3.11 Suggest Location
