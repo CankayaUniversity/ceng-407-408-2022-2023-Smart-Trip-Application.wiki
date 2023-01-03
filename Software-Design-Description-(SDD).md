@@ -124,3 +124,8 @@ This section of the system design includes the system's architectural design, th
 
 ![image](https://user-images.githubusercontent.com/57957472/210412110-78e5a6a8-b52d-43d9-af8c-533e0deb90ce.png)
 > Figure 2.3.11 Suggest Location
+
+### 2.3.12 Check Location Suggestion
+
+![image](https://user-images.githubusercontent.com/57957472/210431664-ac095e14-fde6-42b0-a240-d99ae87c8da8.png)
+> Figure 2.3.12 Check Location Suggestion
