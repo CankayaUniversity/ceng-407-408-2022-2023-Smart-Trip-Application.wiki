@@ -17,6 +17,8 @@
 
 > 2.2 Activity Diagrams
 
+> 2.3 User Interface Design
+
 
 ***
 
