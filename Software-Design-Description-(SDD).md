@@ -55,6 +55,9 @@ This section of the system design includes the system's architectural design, th
 
 ##  2.1 Class Diagram
 
+![classdiagram](https://user-images.githubusercontent.com/79934790/210638624-58fa8447-9b2c-4930-af25-7c1766e66bad.png)
+> Figure 2.1.1 Class Diagram
+
 ##  2.2 Activity Diagrams
 
 ### 2.2.1 Register 
