@@ -137,3 +137,35 @@ This section of the system design includes the system's architectural design, th
 
 ![image](https://user-images.githubusercontent.com/57957472/210591009-1373ee47-c0f9-46bd-8498-75a5fbb6678c.png)
 > Figure 2.3.13 Add Location
+
+##  2.3 User Interface Design
+### 2.3.1 Sign-in Page
+
+![1](https://user-images.githubusercontent.com/101476251/210653881-5a75f11c-feff-4e87-ab17-89d8d6868d81.JPG)
+
+### 2.3.2 Sign up Page
+![2](https://user-images.githubusercontent.com/101476251/210654012-b223263e-07be-45c7-b859-55e00a4344c2.JPG)
+
+### 2.3.3 Authentication Page
+![3](https://user-images.githubusercontent.com/101476251/210654416-99ce468a-7c89-4954-9ed4-b50ee7ac6001.JPG)
+
+### 2.3.4 General Map Page
+![4](https://user-images.githubusercontent.com/101476251/210654558-4ce3383f-36b6-4682-9ede-f084df59f075.JPG)
+
+### 2.3.5 Choose Facilities Page
+![5](https://user-images.githubusercontent.com/101476251/210654643-6a22be7a-605b-466c-9307-0c0e0a762181.JPG)
+
+### 2.3.6 Choose Trip Mode Page
+![6](https://user-images.githubusercontent.com/101476251/210654699-0d85a654-c9e4-41b6-bf5c-162d3cd8682b.JPG)
+
+### 2.3.7 Route Page
+![7](https://user-images.githubusercontent.com/101476251/210654802-75bdd2f3-c36a-4331-ae1d-8dc7d2e3bb0b.JPG)
+
+### 2.3.8 Rating Page
+![8](https://user-images.githubusercontent.com/101476251/210654863-9413d0cc-e363-4787-a99f-1595f1f20f0c.JPG)
+
+***
+![toplu1](https://user-images.githubusercontent.com/101476251/210654887-d865e9be-f4df-421f-aca5-fabd3df8081a.JPG)
+
+![toplu2](https://user-images.githubusercontent.com/101476251/210654897-92e50f04-71e6-4ba8-88ce-30896746f5e5.JPG)
+![toplu3](https://user-images.githubusercontent.com/101476251/210654920-8616ba3d-814a-4736-91bc-a3b10c23a1d4.JPG)
