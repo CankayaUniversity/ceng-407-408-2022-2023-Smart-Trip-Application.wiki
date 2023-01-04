@@ -47,7 +47,7 @@ This software design document explains the Smart Trip Application architecture a
 
 > Glossary of the Smart Trip Application
 
-## 1.4. References
+## 1.4. Motivation
 
 ##  2. DESIGN APPROACH
 
