@@ -15,9 +15,11 @@
 
 > 2.1 Class Diagram
 
-> 2.2 Activity Diagrams
+> 2.2 Data Flow Diagram
 
-> 2.3 User Interface Design
+> 2.3 Activity Diagrams
+
+> 2.4 User Interface Design
 
 
 ***
@@ -62,97 +64,102 @@ This section of the system design includes the system's architectural design, th
 ![classdiagram](https://user-images.githubusercontent.com/79934790/210638624-58fa8447-9b2c-4930-af25-7c1766e66bad.png)
 > Figure 2.1.1 Class Diagram
 
-##  2.2 Activity Diagrams
+## 2.2 Data Flow Diagram
 
-### 2.2.1 Register 
+![dfd diagram2](https://user-images.githubusercontent.com/79934790/210856516-2a4386d7-bb8f-4491-b76e-6714940725ca.png)
+> Figure 2.2.1 Data Flow Diagram
+
+##  2.3 Activity Diagrams
+
+### 2.3.1 Register 
 
 ![register](https://user-images.githubusercontent.com/110225035/210085947-74493531-b549-4fb7-9a2f-58cc733eecda.png)
-> Figure 2.2.1.1 Register
+> Figure 2.3.1.1 Register
 
-### 2.2.2 Sign In 
+### 2.3.2 Sign In 
 
 ![sign-in](https://user-images.githubusercontent.com/110225035/210086080-cfdb39be-0fd2-4b53-a92b-f83992e9cad6.png)
-> Figure 2.2.2.2 Sign In, Authentication, Forgot Password
+> Figure 2.3.2.1 Sign In, Authentication, Forgot Password
 
 ### 2.2.3 Start Trip
 ![activity vpd](https://user-images.githubusercontent.com/101476251/210104842-5dc3874b-8464-4d4d-a761-aaf7335561d1.jpg)
-> Figure 2.2.3.3 Enable Location, Start Trip
+> Figure 2.3.3.1 Enable Location, Start Trip
 
-### 2.2.4 Add Rating
+### 2.3.4 Add Rating
 
 ![addRating-updateRating](https://user-images.githubusercontent.com/79934790/210092535-57781d4f-0184-4ad0-9b1b-6f3fb160ad7d.PNG)
-> Figure 2.2.4.4 Add Rating, Update Rating
+> Figure 2.3.4.1 Add Rating, Update Rating
 
-### 2.2.11 Suggest Location
+### 2.3.5 Suggest Location
 ![image](https://user-images.githubusercontent.com/57957472/210110684-7a71709d-db15-4d69-9797-b0384204a0e9.png)
-> Figure 2.2.11 Suggest Location
+> Figure 2.3.5.1 Suggest Location
 
-### 2.2.12 Check Location Suggestion
+### 2.3.6 Check Location Suggestion
 ![image](https://user-images.githubusercontent.com/57957472/210110692-6c836879-b415-42a6-9138-ad7253421209.png)
-> Figure 2.2.12 Check Location Suggestion
+> Figure 2.2.6.1 Check Location Suggestion
 
-### 2.2.13 Add Location
+### 2.3.7 Add Location
 ![image](https://user-images.githubusercontent.com/57957472/210110810-d243ac95-c568-4678-b217-d5dda176e042.png)
-> Figure 2.2.13 Add Location
+> Figure 2.3.7.1 Add Location
 
-### 2.2.14 Search Location
+### 2.3.8 Search Location
 ![image](https://user-images.githubusercontent.com/57957472/210110821-315895a6-ea71-4f11-b24b-adfae5c0faf1.png)
-> Figure 2.2.14 Search Location
+> Figure 2.3.8.1 Search Location
 
-##  2.3 Sequence Diagrams
+##  2.4 Sequence Diagrams
 
-### 2.3.1 Register
+### 2.4.1 Register
 
 ![reg](https://user-images.githubusercontent.com/110225035/210086627-b1488ecb-84f6-429d-8042-7946987a677c.png)
-> Figure 2.3.1.1 Register
+> Figure 2.4.1.1 Register
 
-### 2.3.2 Sign In
+### 2.4.2 Sign In
 
 ![sign in](https://user-images.githubusercontent.com/110225035/210086667-2fac111f-769b-4e15-8c12-29403451a2e5.png)
-> Figure 2.3.2.1 Sign In
+> Figure 2.4.2.1 Sign In
 
-### 2.3.3 Forgot Password
+### 2.4.3 Forgot Password
 
 ![seqforgotpass](https://user-images.githubusercontent.com/110225035/210086864-0d9ac23d-dbeb-4f1c-9258-5c0e7a62c019.png)
-> Figure 2.3.3.1 Forgot Password
+> Figure 2.4.3.1 Forgot Password
 
-### 2.3.4 Enable Location
+### 2.4.4 Enable Location
 
 ![Untitled](https://user-images.githubusercontent.com/101476251/210114915-a4f2aa97-3fb6-46de-ac97-19176464650a.jpg)
 
-> Figure 2.3.4.1 Enable Location, Start Trip
+> Figure 2.4.4.1 Enable Location, Start Trip
 
-### 2.3.5 Add Rating
+### 2.4.5 Add Rating
 
 ![sequence](https://user-images.githubusercontent.com/79934790/210092649-bc086423-f710-4820-b67a-5dec155824fd.PNG)
-> Figure 2.3.5.1 Add Rating, Update Rating
+> Figure 2.4.5.1 Add Rating, Update Rating
 
-### 2.3.11 Suggest Location
+### 2.4.6 Suggest Location
 
 ![image](https://user-images.githubusercontent.com/57957472/210412110-78e5a6a8-b52d-43d9-af8c-533e0deb90ce.png)
-> Figure 2.3.11 Suggest Location
+> Figure 2.4.6.1 Suggest Location
 
-### 2.3.12 Check Location Suggestion
+### 2.4.7 Check Location Suggestion
 
 ![image](https://user-images.githubusercontent.com/57957472/210431664-ac095e14-fde6-42b0-a240-d99ae87c8da8.png)
-> Figure 2.3.12 Check Location Suggestion
+> Figure 2.4.7.1 Check Location Suggestion
 
-### 2.3.13 Add Location
+### 2.4.8 Add Location
 
 ![image](https://user-images.githubusercontent.com/57957472/210591009-1373ee47-c0f9-46bd-8498-75a5fbb6678c.png)
-> Figure 2.3.13 Add Location
+> Figure 2.4.8.1 Add Location
 
-### 2.3.14 Search Location
+### 2.3.9 Search Location
 
 ![image](https://user-images.githubusercontent.com/57957472/210678306-a8924132-2a5e-4fd1-8bbf-17f71291943c.png)
-> Figure 2.3.13 Add Location
+> Figure 2.4.9.1 Add Location
 
-##  2.3 User Interface Design
-### 2.3.1 Sign-in Page
+##  2.5 User Interface Design
+### 2.5.1 Sign-in Page
 
 ![1](https://user-images.githubusercontent.com/101476251/210653881-5a75f11c-feff-4e87-ab17-89d8d6868d81.JPG)
 
-### 2.3.2 Sign up Page
+### 2.5.2 Sign up Page
 ![2](https://user-images.githubusercontent.com/101476251/210654012-b223263e-07be-45c7-b859-55e00a4344c2.JPG)
 
 ### 2.3.3 Authentication Page
