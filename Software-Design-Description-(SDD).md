@@ -57,6 +57,8 @@ The Smart Trip project offers specific trip modes to users who are on travel, in
 
 ## 1.4. Motivation
 
+As travelers, we often find ourselves in unfamiliar places and in need of essential services such as restrooms or places to eat. However, locating these services can be time-consuming and stressful, especially when we are in a hurry or have specific needs. That's where our smart trip application comes in. By using our app, users can easily plan their trips and locate essential services along the way, saving time and hassle. With the ability to customize their trips based on their needs, our app helps users make the most of their travels and enjoy a smoother, more convenient experience. Whether you're a frequent traveler or just embarking on a one-time journey, our smart trip app is the perfect companion to help you navigate your way.
+
 ##  2. DESIGN APPROACH
 
 This section of the system design includes the system's architectural design, the definition of the problem, the technologies used, user interface design. It also includes diagrams such as Class Diagram, Activity Diagram, Sequence Diagram and Data Flow Diagram.
