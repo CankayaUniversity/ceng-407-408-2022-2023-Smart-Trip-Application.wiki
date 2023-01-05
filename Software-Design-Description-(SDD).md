@@ -19,7 +19,9 @@
 
 > 2.3 Activity Diagrams
 
-> 2.4 User Interface Design
+> 2.4 Sequence Diagrams
+
+> 2.5 User Interface Design
 
 
 ***
@@ -149,7 +151,7 @@ This section of the system design includes the system's architectural design, th
 ![image](https://user-images.githubusercontent.com/57957472/210591009-1373ee47-c0f9-46bd-8498-75a5fbb6678c.png)
 > Figure 2.4.8.1 Add Location
 
-### 2.3.9 Search Location
+### 2.4.9 Search Location
 
 ![image](https://user-images.githubusercontent.com/57957472/210678306-a8924132-2a5e-4fd1-8bbf-17f71291943c.png)
 > Figure 2.4.9.1 Add Location
@@ -162,22 +164,22 @@ This section of the system design includes the system's architectural design, th
 ### 2.5.2 Sign up Page
 ![2](https://user-images.githubusercontent.com/101476251/210654012-b223263e-07be-45c7-b859-55e00a4344c2.JPG)
 
-### 2.3.3 Authentication Page
+### 2.5.3 Authentication Page
 ![3](https://user-images.githubusercontent.com/101476251/210654416-99ce468a-7c89-4954-9ed4-b50ee7ac6001.JPG)
 
-### 2.3.4 General Map Page
+### 2.5.4 General Map Page
 ![4](https://user-images.githubusercontent.com/101476251/210654558-4ce3383f-36b6-4682-9ede-f084df59f075.JPG)
 
-### 2.3.5 Choose Facilities Page
+### 2.5.5 Choose Facilities Page
 ![5](https://user-images.githubusercontent.com/101476251/210654643-6a22be7a-605b-466c-9307-0c0e0a762181.JPG)
 
-### 2.3.6 Choose Trip Mode Page
+### 2.5.6 Choose Trip Mode Page
 ![6](https://user-images.githubusercontent.com/101476251/210654699-0d85a654-c9e4-41b6-bf5c-162d3cd8682b.JPG)
 
-### 2.3.7 Route Page
+### 2.5.7 Route Page
 ![7](https://user-images.githubusercontent.com/101476251/210654802-75bdd2f3-c36a-4331-ae1d-8dc7d2e3bb0b.JPG)
 
-### 2.3.8 Rating Page
+### 2.5.8 Rating Page
 ![8](https://user-images.githubusercontent.com/101476251/210654863-9413d0cc-e363-4787-a99f-1595f1f20f0c.JPG)
 
 ***
