@@ -21,6 +21,7 @@
 > * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/Literature-Review)
 > * [Software Requirement Specification](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/Software-Requirement-Specification-(SRS))
 > * [Sofware Design Description](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/Software-Design-Description-(SDD))
+> * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/CENG-407-Project-Report)
 > * [Project Web Page](https://ysenasimay.wixsite.com/smart-trip)
 
 ***
