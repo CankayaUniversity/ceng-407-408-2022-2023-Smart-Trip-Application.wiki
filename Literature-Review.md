@@ -60,9 +60,8 @@ The problem of finding the best path or route between two places with a single c
 In a trip application, Dijkstra's algorithm can be used to find the shortest path between two locations. For example, if a user wants to find the shortest route between their current location and a nearby restaurant, the algorithm can be used to find the shortest path based on the distance between the locations. The algorithm can also be used to find the shortest path between two locations taking into account other factors such as traffic conditions or the availability of certain amenities along the way. For example, if a user is looking for the shortest route to a restaurant that is wheelchair-accessible, the algorithm can be used to find the shortest path based on the distance and the availability of wheelchair-accessible routes. Additionally, the algorithm can be used to find the shortest path to a destination that has multiple possible routes, allowing the user to choose the route that best meets their needs and preferences.
 
 ![image](https://user-images.githubusercontent.com/57957472/210866205-6f8a0bb9-420a-4726-827a-3fe3d33d69de.png)
-
+<pre>
 `
-
 function Dijkstra(Graph, source):
   dist[source] ← 0
   for each vertex v in Graph:
@@ -81,17 +80,16 @@ function Dijkstra(Graph, source):
         dist[v] ← alt
         prev[v] ← u
   return dist[], prev[]
-
 `
-
+</pre>
 ### 3.2 A* Algorithm
 >A* is a graph search algorithm that is used to find the shortest path between two vertices in a graph. It is an extension of Dijkstra's algorithm that also uses a heuristic function to guide the search. The heuristic function estimates the cost of the optimal path from the current vertex to the goal vertex, and the algorithm uses this estimate to guide the search towards the goal.
 
 In a trip application, A* can be used to find the shortest path between two locations. For example, if a user wants to find the shortest route between their current location and a nearby restaurant, the algorithm can be used to find the shortest path based on the distance between the locations and the estimated time required to travel between the locations. The algorithm can also be used to find the shortest path between two locations taking into account other factors such as traffic conditions or the availability of certain amenities along the way.
 
 Pseudocode for A* algorithm
+<pre>
 `
-
 function A*(start, goal)
     closedSet := {}
     openSet := {start}
@@ -124,16 +122,15 @@ function reconstruct_path(cameFrom, current)
         current := cameFrom[current]
         total_path.append(current)
     return total_path
-
 `
+</pre>
 
 ### 3.3 Breadth First Search
 >Breadth-first search (BFS) is an algorithm for traversing or searching a graph. It begins at the root node and explores all the neighboring nodes at the present depth level before moving on to the nodes at the next depth level. BFS is used to explore all the nodes reachable from the source vertex. It is used to find the shortest path between a starting node and a goal node in an unweighted graph.
 
 In a trip application, BFS can be used to find the shortest path between two locations. For example, if a user wants to find the shortest route between their current location and a nearby restaurant, the algorithm can be used to find the shortest path based on the number of hops (edges traversed) between the locations. The algorithm can also be used to find the shortest path between two locations taking into account other factors such as the availability of certain amenities along the way. For example, if a user is looking for the shortest route to a restaurant that is wheelchair-accessible, the algorithm can be used to find the shortest path based on the number of hops and the availability of wheelchair-accessible routes. Additionally, the algorithm can be used to find the shortest path to a destination that has multiple possible routes, allowing the user to choose the route that best meets their needs and preferences.
-
+<pre>
 `
-
 procedure BFS(G, start_v) is
     let Q be a queue
     label start_v as discovered
@@ -146,16 +143,15 @@ procedure BFS(G, start_v) is
                 Q.enqueue(w)
 
 `
-
+</pre>
 ### 3.4 Bellman-Ford Algorithm
 >The Bellman-Ford algorithm is an algorithm that can be used to find the shortest paths from a source vertex to all other vertices in a weighted graph. It is similar to Dijkstra's algorithm, but it can handle graphs with negative edge weights as well as graphs with negative cycles (cycles with a total weight that is negative). The algorithm works by iteratively relaxing the edges of the graph, starting with the source vertex and working outward. At each iteration, the algorithm updates the distances of the vertices by taking the minimum of the current distance and the distance of the neighboring vertex plus the weight of the edge connecting the two vertices. The algorithm repeats this process until it has completed |V| - 1 iterations, where |V| is the number of vertices in the graph. If the algorithm detects a negative cycle during one of the iterations, it returns an error indicating that no solution exists.
 
 In a trip application, the Bellman-Ford algorithm can be used to find the shortest path between two locations, taking into account both positive and negative edge weights. For example, if a user wants to find the shortest route between their current location and a nearby restaurant, the algorithm can be used to find the shortest path based on the distance between the locations, taking into account any detours or delays along the way. The algorithm can also be used to find the shortest path between two locations taking into account other factors such as traffic conditions or the availability of certain amenities along the way.
 
 Pseudocode for Bellman-ford algorithm
-
+<pre>
 `
-
 procedure BellmanFord(list vertices, list edges, vertex source)
    for each vertex v in vertices:
        distance[v] := inf
@@ -170,24 +166,23 @@ procedure BellmanFord(list vertices, list edges, vertex source)
        if distance[u] + w < distance[v]:
            error "Graph contains a negative-weight cycle"
    return distance[], predecessor[]
-
 `
+</pre>
 
 ### 3.5 Floyd-Warshall Algorithm
 >The Floyd-Warshall algorithm is an algorithm for finding the shortest paths in a weighted graph with positive or negative edge weights (but with no negative cycles). It is a dynamic programming algorithm that computes the shortest path between all pairs of nodes in a graph. The algorithm works by iteratively updating the distances between the nodes, starting with a distance matrix that contains the weights of the edges between the nodes. At each iteration, the algorithm compares the distances between the nodes through each intermediate node and updates the distance matrix with the minimum distance. The algorithm repeats this process until it has completed |V| - 1 iterations, where |V| is the number of vertices in the graph.
 
 In a trip application, the Floyd-Warshall algorithm can be used to find the shortest path between any two locations in the graph. For example, if a user wants to find the shortest route between their current location and a nearby restaurant, the algorithm can be used to find the shortest path based on the distance between the locations, taking into account any detours or delays along the way. The algorithm can also be used to find the shortest path between two locations taking into account other factors such as traffic conditions or the availability of certain amenities along the way.
-
+<pre>
 `
-
 procedure FloydWarshall()
    for each vertex v in vertices:
        for each vertex u in vertices:
            for each vertex w in vertices:
                if distance[u][w] > distance[u][v] + distance[v][w]:
                    distance[u][w] := distance[u][v] + distance[v][w]
-
 `
+</pre>
 
 ## 4. RELATED WORKS
 ### 4.1  SitOrSquat: Restroom Finder
