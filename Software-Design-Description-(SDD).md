@@ -5,7 +5,7 @@
 
 >  1.1. Purpose
 
->  1.2. Overview
+>  1.2. Scope
 
 >  1.3. Definitions And Acronyms, Abbreviations
 
@@ -28,7 +28,9 @@
 
 This software design document explains the Smart Trip Application architecture and system design. The primary goal of this document is to describe the technical vision for how the criteria in the SRS paper will be achieved. This contains the architectural aspects of the system as well as the operations that each module will conduct. The goal is to guide a design that any user reading this report may simply apply. This document's primary audience is users of Smart Trip Application, i.e. people who want to find a clean and reliable restroom when traveling.
 
-## 1.2. Overview
+## 1.2.Scope
+
+The Smart Trip project offers specific trip modes to users who are on travel, in line with their needs. It is enough for people who want to use the application to download it to their phone, the use of the application allows both the location from where you are to create a road route between the destinations according to their needs and displays the centers of need on the route by selecting a specific location. It needs to allow location services. After completing the membership, the user chooses the facilities s/he needs and the user is asked to select a trip mode. The route of the user is determined according to the selected trip mode. Then the user can rate this journey and the status of the facility s/he uses.
 
 ## 1.3. Definitions And Acronyms, Abbreviations
 
