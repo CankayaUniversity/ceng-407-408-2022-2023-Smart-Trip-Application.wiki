@@ -3,8 +3,7 @@
 ###  PROJECT WORK PLAN 
 
 
-![work_plan_upd](https://user-images.githubusercontent.com/101476251/207905694-2a3319f3-a1bc-4b56-ad86-9cdf2edd3c92.JPG)
-
+![image](https://user-images.githubusercontent.com/57957472/210887381-bb095c06-cc77-417a-91b1-995639b39795.png)
 
 
 ***
