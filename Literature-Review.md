@@ -61,7 +61,9 @@ In a trip application, Dijkstra's algorithm can be used to find the shortest pat
 
 ![image](https://user-images.githubusercontent.com/57957472/210866205-6f8a0bb9-420a-4726-827a-3fe3d33d69de.png)
 
-`function Dijkstra(Graph, source):
+`
+
+function Dijkstra(Graph, source):
   dist[source] ← 0
   for each vertex v in Graph:
     if v ≠ source
@@ -79,6 +81,7 @@ In a trip application, Dijkstra's algorithm can be used to find the shortest pat
         dist[v] ← alt
         prev[v] ← u
   return dist[], prev[]
+
 `
 
 ### 3.2 A* Algorithm
@@ -88,6 +91,7 @@ In a trip application, A* can be used to find the shortest path between two loca
 
 Pseudocode for A* algorithm
 `
+
 function A*(start, goal)
     closedSet := {}
     openSet := {start}
@@ -120,6 +124,7 @@ function reconstruct_path(cameFrom, current)
         current := cameFrom[current]
         total_path.append(current)
     return total_path
+
 `
 
 ### 3.3 Breadth First Search
@@ -128,6 +133,7 @@ function reconstruct_path(cameFrom, current)
 In a trip application, BFS can be used to find the shortest path between two locations. For example, if a user wants to find the shortest route between their current location and a nearby restaurant, the algorithm can be used to find the shortest path based on the number of hops (edges traversed) between the locations. The algorithm can also be used to find the shortest path between two locations taking into account other factors such as the availability of certain amenities along the way. For example, if a user is looking for the shortest route to a restaurant that is wheelchair-accessible, the algorithm can be used to find the shortest path based on the number of hops and the availability of wheelchair-accessible routes. Additionally, the algorithm can be used to find the shortest path to a destination that has multiple possible routes, allowing the user to choose the route that best meets their needs and preferences.
 
 `
+
 procedure BFS(G, start_v) is
     let Q be a queue
     label start_v as discovered
@@ -138,6 +144,7 @@ procedure BFS(G, start_v) is
             if w is not labeled as discovered then
                 label w as discovered
                 Q.enqueue(w)
+
 `
 
 ### 3.4 Bellman-Ford Algorithm
@@ -148,6 +155,7 @@ In a trip application, the Bellman-Ford algorithm can be used to find the shorte
 Pseudocode for Bellman-ford algorithm
 
 `
+
 procedure BellmanFord(list vertices, list edges, vertex source)
    for each vertex v in vertices:
        distance[v] := inf
@@ -162,6 +170,7 @@ procedure BellmanFord(list vertices, list edges, vertex source)
        if distance[u] + w < distance[v]:
            error "Graph contains a negative-weight cycle"
    return distance[], predecessor[]
+
 `
 
 ### 3.5 Floyd-Warshall Algorithm
@@ -170,12 +179,14 @@ procedure BellmanFord(list vertices, list edges, vertex source)
 In a trip application, the Floyd-Warshall algorithm can be used to find the shortest path between any two locations in the graph. For example, if a user wants to find the shortest route between their current location and a nearby restaurant, the algorithm can be used to find the shortest path based on the distance between the locations, taking into account any detours or delays along the way. The algorithm can also be used to find the shortest path between two locations taking into account other factors such as traffic conditions or the availability of certain amenities along the way.
 
 `
+
 procedure FloydWarshall()
    for each vertex v in vertices:
        for each vertex u in vertices:
            for each vertex w in vertices:
                if distance[u][w] > distance[u][v] + distance[v][w]:
                    distance[u][w] := distance[u][v] + distance[v][w]
+
 `
 
 ## 4. RELATED WORKS
