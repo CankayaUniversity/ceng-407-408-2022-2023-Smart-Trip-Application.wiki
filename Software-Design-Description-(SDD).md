@@ -142,7 +142,7 @@ This section of the system design includes the system's architectural design, th
 
 ### 2.3.14 Search Location
 
-![image](https://user-images.githubusercontent.com/57957472/210677988-ffda40f3-b803-4e44-8550-a548329be0ce.png)
+![image](https://user-images.githubusercontent.com/57957472/210678306-a8924132-2a5e-4fd1-8bbf-17f71291943c.png)
 > Figure 2.3.13 Add Location
 
 ##  2.3 User Interface Design
