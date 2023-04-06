@@ -10,6 +10,14 @@ This test plan document includes test cases for Sign-Up, Log-In, Allowing Camera
 ## 1.4. Glossary
 
 # 2. Features to be tested
+## 2.1 Open Page (OP)
+This is the page that the user will encounter when entering the application for the first time. This page is the page where the user will log in or be directed to the sign-up screen if s/he is not registered.
+
+## 2.2 Log In (LI)
+Users enter their email and password. After clicking the log in button, it redirects to the homepage.
+
+## 2.3 Sign Up (SU)
+Users who want to register for the application enter their username, email and password. Then the user presses the register button and after this process the profile is created successfully.
 
 # 3. Features not to be tested
 
