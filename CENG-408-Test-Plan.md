@@ -21,15 +21,15 @@ Users who want to register for the application enter their username, email and p
 
 
 
-## 2._ Add rating
+## 2._ Add Rating (AR)
 
 Users rate the facilities out of 5 stars. These scores are kept and updated by taking their averages.
 
-## 2._ Add review
+## 2._ Add Review (AR)
 
-Users add reviews about the facility they have visited by clicking the review section.
+Users make reviews about the facility they have visited by clicking the review section.
 
-## 2._ Show reviews and ratings
+## 2._ Show Reviews and Ratings (SR)
 
 The reviews and ratings can be accessed by clicking the show reviews button.
 
@@ -44,8 +44,8 @@ The reviews and ratings can be accessed by clicking the show reviews button.
 # 6.Detailed Test Cases
 
 
-## 6._ RS.GR.01
-![image](https://user-images.githubusercontent.com/110225035/230505483-10bc67b0-e806-43f7-a743-fd17ddbc323e.png)
+## 6._ RS.AR.01
+![image](https://user-images.githubusercontent.com/110225035/230508414-7c33e140-9525-45fe-860a-8fbe513e9c33.png)
 
 ## 6._ RS.SR.01
 ![image](https://user-images.githubusercontent.com/110225035/230506010-f884da36-5da0-411d-9c3d-614e320567f3.png)
