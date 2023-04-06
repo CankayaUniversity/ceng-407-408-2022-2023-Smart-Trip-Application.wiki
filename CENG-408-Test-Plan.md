@@ -5,29 +5,35 @@
 The purpose of this test plan is to establish a structured approach for conducting tests on the Smart Trip application. It serves as a reference for team members, outlining which features will be tested or omitted, as well as providing details on planned test cases, workflows, and testing methods.
 
 ## 1.3. Scope
-This test plan document includes test cases for Sign-Up, Log-In, Allowing Camera, Photo Library, and Location, Ranking, Reviewing (Making and Showing Review), Navigation (Checking Location), Filtering, and Listing Facilities. This document will go over each of these functions in depth. The test requirements, test scenarios, how tests will be passed or failed, and test scenarios are also explained in this document. The document's goal is to clarify what should be tested and how test cases should be executed.
+This test plan document includes test cases for Sign-Up, Log-In, Allowing Camera, Photo Library, Location, Ranking, Reviewing (Making and Showing Review), Navigation (Checking Location), Filtering, and Listing Facilities. This document will go over each of these functions in depth. The test requirements, test scenarios, and how tests will be passed or failed, and test scenarios are also explained in this document. The document's goal is to clarify what should be tested and how test cases should be executed.
 
 ## 1.4. Glossary
 
 # 2. Features to be tested
+
 ## 2.1 Open Page (OP)
+
 This is the page that the user will encounter when entering the application for the first time. This page is the page where the user will log in or be directed to the sign-up screen if s/he is not registered.
 
 ## 2.2 Log In (LI)
-Users enter their email and password. After clicking the log in button, it redirects to the homepage.
+
+Users enter their email and password. After clicking the log-in button, it redirects to the homepage.
 
 ## 2.3 Sign Up (SU)
-Users who want to register for the application enter their username, email and password. Then the user presses the register button and after this process the profile is created successfully.
 
+Users who want to register for the application enter their username, email, and password. Then the user presses the register button and the profile is created successfully after this process.
 
-
-## 2._ Add Rating (AR)
+## 2.4 Add Rating (AR)
 
 Users rate the facilities out of 5 stars. These scores are kept and updated by taking their averages.
 
+## 2.5 Do Filtering (DF)
+
+Users can select specific features (disabled toilet, shopping mall, baby care room, etc.) and filter the places suitable for this election result.
+
 ## 2._ Add Review (AR)
 
-Users make reviews about the facility they have visited by clicking the review section.
+Users review the facility they have visited by clicking the review section.
 
 ## 2._ Show Reviews and Ratings (SR)
 
