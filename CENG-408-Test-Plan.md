@@ -28,3 +28,10 @@ Users who want to register for the application enter their username, email and p
 # 5.Test Cases
 
 # 6.Detailed Test Cases
+
+
+## 6._ RS.GR.01
+![image](https://user-images.githubusercontent.com/110225035/230505483-10bc67b0-e806-43f7-a743-fd17ddbc323e.png)
+
+## 6._ RS.SR.01
+![image](https://user-images.githubusercontent.com/110225035/230505573-a25c2726-9104-4c8d-b71c-84b9ef701f1d.png)
