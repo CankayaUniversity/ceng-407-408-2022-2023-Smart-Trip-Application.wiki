@@ -19,6 +19,20 @@ Users enter their email and password. After clicking the log in button, it redir
 ## 2.3 Sign Up (SU)
 Users who want to register for the application enter their username, email and password. Then the user presses the register button and after this process the profile is created successfully.
 
+
+
+## 2._ Add rating
+
+Users rate the facilities out of 5 stars. These scores are kept and updated by taking their averages.
+
+## 2._ Add review
+
+Users add reviews about the facility they have visited by clicking the review section.
+
+## 2._ Show reviews and ratings
+
+The reviews and ratings can be accessed by clicking the show reviews button.
+
 # 3. Features not to be tested
 
 # 4. Pass/Fail Criteria
