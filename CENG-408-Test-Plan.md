@@ -29,7 +29,7 @@ Users rate the facilities out of 5 stars. These scores are kept and updated by t
 
 ## 2.5 Do Filtering (DF)
 
-Users can select specific features (disabled toilet, shopping mall, baby care room, etc.) and filter the places suitable for this election result.
+It includes the features that the user wants to be in the location they go to (shopping mall, babysitting place, disabled toilet, etc.). The user clicks on the desired filtering feature or features and selects the save button. The eligible ones are then listed.
 
 ## 2._ Add Review (AR)
 
@@ -38,6 +38,16 @@ Users review the facility they have visited by clicking the review section.
 ## 2._ Show Reviews and Ratings (SR)
 
 The reviews and ratings can be accessed by clicking the show reviews button.
+
+## 2._ Allow Location (AL)
+
+
+
+
+## 2._ Check Location (CL)
+
+
+
 
 # 3. Features not to be tested
 
@@ -55,3 +65,6 @@ The reviews and ratings can be accessed by clicking the show reviews button.
 
 ## 6._ RS.SR.01
 ![image](https://user-images.githubusercontent.com/110225035/230506010-f884da36-5da0-411d-9c3d-614e320567f3.png)
+
+## 6._ RS.DF.01
+![Capture](https://user-images.githubusercontent.com/101476251/230518114-db882818-3369-46df-8e4c-d9251aaa3d27.JPG)
