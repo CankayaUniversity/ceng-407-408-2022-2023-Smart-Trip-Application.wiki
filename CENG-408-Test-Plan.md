@@ -54,6 +54,7 @@ The reviews and ratings can be accessed by clicking the show reviews button.
 # 4. Pass/Fail Criteria
 
 ## 4.1. Exit Criteria
+In this document, “H” refers to the Highest priority, and “M” refers to the Medium priority. If all the High (also called “H”) and Medium (also called “M”) priority cases are passed the product is considered to be successful. 
 
 # 5.Test Cases
 
