@@ -69,3 +69,8 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 
 ## 6._ RS.DF.01
 ![Capture](https://user-images.githubusercontent.com/101476251/230518114-db882818-3369-46df-8e4c-d9251aaa3d27.JPG)
+
+## 6._ RS.DR.01
+![Capture2](https://user-images.githubusercontent.com/101476251/230732218-b373abc5-e10e-4ddf-a644-9f32529796c5.JPG)
+
+
