@@ -1,0 +1,1 @@
+[CENG 408 Work Plan](https://docs.google.com/spreadsheets/d/19pevA6xjY2fEecfJ0andgAh6paQsH3S-8YpkaSyI33A/edit#gid=0)
