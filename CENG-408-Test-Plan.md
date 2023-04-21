@@ -41,13 +41,11 @@ The reviews and ratings can be accessed by clicking the show reviews button.
 
 ## 2._ Allow Location (AL)
 
-
-
+App must access user location. Users allows application to use location services. 
 
 ## 2._ Check Location (CL)
 
-
-
+Location of user must be viewable and consistent on the map.
 
 # 3. Features not to be tested
 
