@@ -41,7 +41,7 @@ The reviews and ratings can be accessed by clicking the show reviews button.
 
 ## 2.8 Allow Location (AL)
 
-App must access user location. Users allows application to use location services. 
+App must access user location. Users allows application to use location services. This can be undone in settings page.
 
 ## 2.9 Check Location (CL)
 
