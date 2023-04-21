@@ -31,19 +31,19 @@ Users rate the facilities out of 5 stars. These scores are kept and updated by t
 
 It includes the features that the user wants to be in the location they go to (shopping mall, babysitting place, disabled toilet, etc.). The user clicks on the desired filtering feature or features and selects the save button. The eligible ones are then listed.
 
-## 2._ Add Review (AR)
+## 2.6 Add Review (AR)
 
 Users review the facility they have visited by clicking the review section.
 
-## 2._ Show Reviews and Ratings (SR)
+## 2.7 Show Reviews and Ratings (SR)
 
 The reviews and ratings can be accessed by clicking the show reviews button.
 
-## 2._ Allow Location (AL)
+## 2.8 Allow Location (AL)
 
 App must access user location. Users allows application to use location services. 
 
-## 2._ Check Location (CL)
+## 2.9 Check Location (CL)
 
 Location of user must be viewable and consistent on the map.
 
