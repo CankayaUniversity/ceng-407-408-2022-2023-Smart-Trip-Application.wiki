@@ -47,6 +47,10 @@ App must access user location. Users allows application to use location services
 
 Location of user must be viewable and consistent on the map.
 
+## 2.10 Allow Camera (AC)
+
+The application can access its camera and photo gallery depending on the user's request. This can be reverted from the settings page.
+
 # 3. Features not to be tested
 
 # 4. Pass/Fail Criteria
@@ -62,23 +66,33 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 # 6.Detailed Test Cases
 
 ## 6.1 LG.US.01
-![forgotpassword](https://user-images.githubusercontent.com/79934790/233727210-0d650ca9-c40b-4c82-a8da-b75a09cf52d7.PNG)
+![lgus01](https://user-images.githubusercontent.com/79934790/233738080-1c952495-448f-45a9-8911-c066f7b3c7b8.PNG)
 
-## 6._ RS.AR.01
+## 6.2 LG.US.02
+![lgus02](https://user-images.githubusercontent.com/79934790/233738150-192338bb-e522-41cc-b561-ad64a97dc6ef.PNG)
+
+## 6.3 LG.US.03
+![lgus03](https://user-images.githubusercontent.com/79934790/233738210-85891b4f-5095-489a-a635-d570e7cefb7d.PNG)
+
+## 6.4 RS.AR.01
 ![image](https://user-images.githubusercontent.com/110225035/230508414-7c33e140-9525-45fe-860a-8fbe513e9c33.png)
 
-## 6._ RS.SR.01
+## 6.5 RS.SR.01
 ![image](https://user-images.githubusercontent.com/110225035/230506010-f884da36-5da0-411d-9c3d-614e320567f3.png)
 
-## 6._ RS.DF.01
+## 6.6 RS.DF.01
 ![Capture](https://user-images.githubusercontent.com/101476251/230518114-db882818-3369-46df-8e4c-d9251aaa3d27.JPG)
 
-## 6._ RS.DR.01
+## 6.7 RS.DR.01
 ![Capture2](https://user-images.githubusercontent.com/101476251/230732218-b373abc5-e10e-4ddf-a644-9f32529796c5.JPG)
 
-## 6._ RS.AL.01
+## 6.8 RS.AL.01
 ![image](https://user-images.githubusercontent.com/57957472/233717875-fbf2342e-36b4-42dd-b84c-0ebb475ad1a3.png)
 
-## 6._ RS.CL.01
+## 6.9 RS.CL.01
 ![image](https://user-images.githubusercontent.com/57957472/233719161-d6d014d6-820c-4509-a68f-f11950170a62.png)
+
+## 6.10 RS.AC.01
+![rsac01](https://user-images.githubusercontent.com/79934790/233738251-8c644cfb-e36a-4e85-84f8-d03dbf600ba8.PNG)
+
 
