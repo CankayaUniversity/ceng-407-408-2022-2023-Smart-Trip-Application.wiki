@@ -57,12 +57,12 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 # 5.Test Cases
 
 ## 5.1 Login Part
-![loginpart](https://user-images.githubusercontent.com/79934790/233726805-13e515bb-71dc-4dfe-8079-dad63d2f89c9.PNG)
+![loginpart](https://user-images.githubusercontent.com/79934790/233727198-d9c44fde-eb48-4354-b797-adf362576f5f.PNG)
 
 # 6.Detailed Test Cases
 
 ## 6.1 LG.US.01
-![forgotpassword](https://user-images.githubusercontent.com/79934790/233726821-aa2d501a-0739-4752-9283-c7cc64b1f6bf.PNG)
+![forgotpassword](https://user-images.githubusercontent.com/79934790/233727210-0d650ca9-c40b-4c82-a8da-b75a09cf52d7.PNG)
 
 ## 6._ RS.AR.01
 ![image](https://user-images.githubusercontent.com/110225035/230508414-7c33e140-9525-45fe-860a-8fbe513e9c33.png)
