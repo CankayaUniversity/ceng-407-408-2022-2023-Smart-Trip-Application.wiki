@@ -154,21 +154,19 @@ IOS and Android based mobile devices must have an internet connection in order f
 
 3.2.2.1 Register
 
-![image](https://user-images.githubusercontent.com/101476251/207969396-fe7b0c25-c87d-42f4-b3d2-47217861f4e1.png)
-
+![1](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/9f8e8b02-db06-41d3-89d4-19c9c45edcb9)
 
 3.2.2.2 Login
 
-![image](https://user-images.githubusercontent.com/101476251/207968817-24d61c81-d95d-4b41-b3b4-27237c8f5513.png)
-
+![2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/ec6b4962-0ba8-4772-9fa9-be8eb89f62ca)
 
 3.2.2.3 Enable Location
 
-![image](https://user-images.githubusercontent.com/101476251/207969577-f5213270-39c3-4c5b-a1ce-a26f40dfb8fb.png)
+![3](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/7633e055-7f9f-49cb-81d8-7a1a0ee233f7)
 
 3.2.2.4 Start Trip
 
-![image](https://user-images.githubusercontent.com/101476251/207969824-b1b2b09e-022f-4c2d-ba5a-9d721fbff485.png)
+![4](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/9586f8d0-6a83-4097-8148-6357787f616c)
 
 3.2.2.5 Authentication
 
@@ -176,15 +174,15 @@ IOS and Android based mobile devices must have an internet connection in order f
 
 3.2.2.6 Check Location Permission
 
-![uc-7](https://user-images.githubusercontent.com/79934790/207991985-4226e03a-36a1-4980-937f-9e1e1a6e975a.PNG)
+![6](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/48948e17-daf4-4b08-b12a-886d92359ba2)
 
 3.2.2.7 Add Rating
 
-![uc-8](https://user-images.githubusercontent.com/79934790/207992011-2defafee-4cd5-40c7-af19-279313780593.PNG)
+![7](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/49f91eea-39cf-42e3-9e75-e9333feefa97)
 
 3.2.2.8 Update Rating
 
-![uc-9](https://user-images.githubusercontent.com/79934790/207992030-9fb3da38-5397-4c92-be0c-16eecc2cf5a2.PNG)
+![8](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/c9ab237c-c337-47c6-b78a-310f5ca0c873)
 
 3.2.2.9 Show Location
 
