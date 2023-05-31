@@ -43,7 +43,7 @@
 
 > 3.2.2 Use Cases
 
-> 3.2.2.1 Register
+> 3.2.2.1 Sign Up
 
 > 3.2.2.2 Login
 
@@ -152,7 +152,7 @@ IOS and Android based mobile devices must have an internet connection in order f
 
 ## 3.2.2 Use Cases
 
-3.2.2.1 Register
+3.2.2.1 Sign Up
 
 ![1](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/9f8e8b02-db06-41d3-89d4-19c9c45edcb9)
 
