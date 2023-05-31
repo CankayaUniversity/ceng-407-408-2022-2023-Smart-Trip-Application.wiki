@@ -68,11 +68,14 @@
 
 This software requirements setting document aims to identify requirements for the “Smart Journey Application” co-creation project. This project provides information about how the application works and how the application is developed with this new technology. In addition, restrictions on the use of the application in SRS and information about the functions of the recommended software are given.
 
-SSmart Trip Application is a mobile application designed to assist users' activities depending on their user needs, which they can use both for travel and daily use.
+Smart Trip Application is a mobile application designed to assist users' activities depending on their user needs, which they can use both for travel and daily use.
 Our application allows users to go from their current location to the desired location by obtaining their location information, and the user can search and find the facility that will serve him best in line with his needs. By using the filtering feature, the user can see, score, and comment on high-rated and clean facilities suitable for their needs. In this way, it is possible for the users to see the facilities and toilets around them by remote calculation and to make plans.
+
 ## 1.1 Purpose 
 
-The aim of this project is to develop a smart system that aims to enable users to reach their basic needs as soon as possible during the journey and to integrate this system into the mobile application. Thanks to this mobile application, people will be able to meet their own needs as soon as possible and thus reach happy and comfortable travel planning. Thanks to the location information requested from the users, the mobile application detects where the user is and offers two different solutions to the user according to the final destination. The user can choose the solution determined by the application according to the needs of the user. If the user wants the user can determine his/her own path, while the application shows the needs on the map according to the choices made by the user. While making the project, pathfinding algorithms will be used and various software requirements will be utilized in order for the user to see an advanced application in the mobile application.
+The aim of this project is to develop a smart system that aims to reach the cleanest and most comfortable ones while reaching the basic needs of the users and to integrate this system into the mobile application. Thanks to this mobile application, people will be able to see the facilities suitable for their needs, plan remotely and reach the location they will go from their own location in case of any travel.
+The mobile application detects where the user is, thanks to the location information requested from the users. If the user wishes, s/he can filter the facilities with the desired features by using the filtering feature, accessing the comments about these facilities, and making his/her own comments and ratings. If the user wants, s/he can start with his own location, specify the destination and switch to travel mode. During the project, various software requirements will be used so that the user can see an advanced application in the mobile application.
+
 ***
 ## 2. General Description
 Various aspects of the project will be discussed in this section.
