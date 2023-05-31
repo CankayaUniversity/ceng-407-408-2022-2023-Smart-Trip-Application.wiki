@@ -141,11 +141,14 @@ IOS and Android based mobile devices must have an internet connection in order f
 ## 3.2 Functional Requirements
 ## 3.2.1 Use Case Diagrams
 
-![image](https://user-images.githubusercontent.com/101476251/207968105-4a8ac34c-c2ea-450f-a016-2c93471e4b1a.png)
+![usecase1](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/9bb1ffcc-5abb-4217-a6cd-1c0593cb0ea5)
 
-![image](https://user-images.githubusercontent.com/101476251/207967962-87a02a74-a4a5-4035-b4ac-53d25b99e405.png)
 
-![image](https://user-images.githubusercontent.com/101476251/207968022-2dc02e30-4889-4c10-b756-7d0df7653147.png)
+![usecase2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/f802c02f-5247-4ab5-a66d-a7166ad72e9b)
+
+
+![usecase3](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/b2eefa4e-8a80-4f23-a48e-5ba7e957bb55)
+
 
 ## 3.2.2 Use Cases
 
