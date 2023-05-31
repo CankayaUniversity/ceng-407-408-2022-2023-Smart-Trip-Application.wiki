@@ -74,10 +74,10 @@ This section of the system design includes the system's architectural design, th
 
 ##  2.3 Activity Diagrams
 
-### 2.3.1 Register 
+### 2.3.1 Sign Up 
 
-![register](https://user-images.githubusercontent.com/110225035/210085947-74493531-b549-4fb7-9a2f-58cc733eecda.png)
-> Figure 2.3.1.1 Register
+![login](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/0fe7b8ee-993d-4391-8f4d-5e1393751650)
+> Figure 2.3.1.1 Sign up
 
 ### 2.3.2 Sign In 
 
