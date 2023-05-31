@@ -34,7 +34,7 @@ This software design document explains the Smart Trip Application architecture a
 
 ## 1.2.Scope
 
-The Smart Trip project offers specific trip modes to users who are on travel, in line with their needs. It is enough for people who want to use the application to download it to their phone, the use of the application allows both the location from where you are to create a road route between the destinations according to their needs and displays the centers of need on the route by selecting a specific location. It needs to allow location services. After completing the membership, the user chooses the facilities s/he needs and the user is asked to select a trip mode. The route of the user is determined according to the selected trip mode. Then the user can rate this journey and the status of the facility s/he uses.
+Smart Trip Application is a user friendly mobile application designed to make your travel experiences more convenient and hygienic. With a focus on cleanliness, the app provides users with real-time information about clean and well-maintained toilets in their vicinity, both for users on the go and in their current location. By simply downloading the app onto their smartphones, users gain instant access to a vast database of toilet facilities, ensuring they can find a clean and comfortable restroom wherever they are. To enhance user experience, the Smart Trip Application seamlessly integrates with Google Maps, allowing users to create routes and navigate to their desired location while simultaneously identifying nearby clean toilets. By connecting with Google Maps, the app optimizes travel routes based on the user's current location, ensuring they can easily find a restroom when needed without any hassle or detours.To utilize the full functionality of the app, users are prompted to grant location access, enabling the Smart Trip Application to provide precise and accurate information about nearby clean toilets. This feature ensures that users can quickly identify the closest facilities, even in unfamiliar surroundings, saving them time and ensuring their comfort while on the move.Once registered, users can leave comments and ratings for the facilities they visit.
 
 ## 1.3. Definitions And Acronyms, Abbreviations
 
@@ -49,7 +49,6 @@ The Smart Trip project offers specific trip modes to users who are on travel, in
 | Android | An open source and free mobile operating system based on Linux, developed for use on mobile devices and mobile phones. |
 | iOS | Apple's mobile operating system originally developed for the iPhone but later used on the iPod touch and iPad. |
 | User | Someone that uses a product or service such as Smart Trip Application.|
-| Admin | A person in charge of administration in a business or organization. |
 |Database| A structured collection of information or data that is often saved electronically in a computer system. |
 |IEEE| Institute of Electrics and Electronics Engineering |
 
