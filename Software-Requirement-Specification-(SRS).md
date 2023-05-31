@@ -161,51 +161,48 @@ IOS and Android based mobile devices must have an internet connection in order f
 
 ![image](https://user-images.githubusercontent.com/101476251/207968817-24d61c81-d95d-4b41-b3b4-27237c8f5513.png)
 
-3.2.2.3 Forgot Password
 
-![image](https://user-images.githubusercontent.com/101476251/207968910-71c2cb50-a905-4d8c-bd88-18dfc0a0b508.png)
-
-3.2.2.4 Enable Location
+3.2.2.3 Enable Location
 
 ![image](https://user-images.githubusercontent.com/101476251/207969577-f5213270-39c3-4c5b-a1ce-a26f40dfb8fb.png)
 
-3.2.2.5 Start Trip
+3.2.2.4 Start Trip
 
 ![image](https://user-images.githubusercontent.com/101476251/207969824-b1b2b09e-022f-4c2d-ba5a-9d721fbff485.png)
 
-3.2.2.6 Authentication
+3.2.2.5 Authentication
 
 ![uc-6](https://user-images.githubusercontent.com/79934790/207991938-3673a61d-444e-4cfc-94b3-1bca31a8de72.PNG)
 
-3.2.2.7 Check Location Permission
+3.2.2.6 Check Location Permission
 
 ![uc-7](https://user-images.githubusercontent.com/79934790/207991985-4226e03a-36a1-4980-937f-9e1e1a6e975a.PNG)
 
-3.2.2.8 Add Rating
+3.2.2.7 Add Rating
 
 ![uc-8](https://user-images.githubusercontent.com/79934790/207992011-2defafee-4cd5-40c7-af19-279313780593.PNG)
 
-3.2.2.9 Update Rating
+3.2.2.8 Update Rating
 
 ![uc-9](https://user-images.githubusercontent.com/79934790/207992030-9fb3da38-5397-4c92-be0c-16eecc2cf5a2.PNG)
 
-3.2.2.10 Show Location
+3.2.2.9 Show Location
 
 ![uc-10](https://user-images.githubusercontent.com/79934790/207992044-b607ab9f-c9db-436b-92b5-629f4768062d.PNG)
 
-3.2.2.11 Suggest Location
+3.2.2.10 Suggest Location
 
 ![image](https://user-images.githubusercontent.com/57957472/208136645-707b8aa5-3f43-4cd7-8193-ab4cf6d03971.png)
 
-3.2.2.12 Check Location Suggestion
+3.2.2.11 Check Location Suggestion
 
 ![image](https://user-images.githubusercontent.com/57957472/208136542-d300c1ff-d5f2-4a5f-8d76-40be21cf03f6.png)
 
-3.2.2.13 Add Location
+3.2.2.12 Add Location
 
 ![image](https://user-images.githubusercontent.com/57957472/208136393-d28a7858-1b6e-4068-b3bb-cf3fc33f6e05.png)
 
-3.2.2.14 Search Location
+3.2.2.13 Search Location
 
 ![image](https://user-images.githubusercontent.com/57957472/210110001-eca919fe-63c0-42ef-b918-ca392cb80204.png)
 
