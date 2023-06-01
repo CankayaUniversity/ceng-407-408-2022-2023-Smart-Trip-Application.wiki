@@ -5,9 +5,9 @@
 
 > > 1.3 [Login](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-3-login)
 
-> > 1.4 [Map](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-5-search-facility)
+> > 1.4 [Map](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-4-map)
 
-> > 1.5 [Search Facility]
+> > 1.5 [Search Facility](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-5-search-facility)
 
 > > 1.6 [Select Facility](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-6-facility-details-page)
 
