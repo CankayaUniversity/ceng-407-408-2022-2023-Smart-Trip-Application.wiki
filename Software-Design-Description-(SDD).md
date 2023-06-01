@@ -131,33 +131,39 @@ This section of the system design includes the system's architectural design, th
 > Figure 2.4.4.1 Search Location , Start Trip Mode
 
 ##  2.5 User Interface Design
-### 2.5.1 Sign-in Page
+### 2.5.1 Home Page
+![home](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/bd332c12-d4ac-4c49-ae4c-dedcac7f390e)
 
-![1](https://user-images.githubusercontent.com/101476251/210653881-5a75f11c-feff-4e87-ab17-89d8d6868d81.JPG)
 
 ### 2.5.2 Sign up Page
-![2](https://user-images.githubusercontent.com/101476251/210654012-b223263e-07be-45c7-b859-55e00a4344c2.JPG)
+![sign up](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/7cbec1c0-6332-4b11-9252-d1524ab816dc)
 
-### 2.5.3 Authentication Page
-![3](https://user-images.githubusercontent.com/101476251/210654416-99ce468a-7c89-4954-9ed4-b50ee7ac6001.JPG)
+
+### 2.5.3 Login Page
+![loginn](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/0073eea1-19f5-48b0-9e24-6479a5ef7328)
+
 
 ### 2.5.4 General Map Page
-![4](https://user-images.githubusercontent.com/101476251/210654558-4ce3383f-36b6-4682-9ede-f084df59f075.JPG)
+![map](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/b108ddd8-839d-42b1-bcfc-0fdd599a4d32)
+
 
 ### 2.5.5 Choose Facilities Page
-![5](https://user-images.githubusercontent.com/101476251/210654643-6a22be7a-605b-466c-9307-0c0e0a762181.JPG)
+![near](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/13603900-b159-4f04-8f0d-787afc1aeb84)
 
-### 2.5.6 Choose Trip Mode Page
-![6](https://user-images.githubusercontent.com/101476251/210654699-0d85a654-c9e4-41b6-bf5c-162d3cd8682b.JPG)
 
-### 2.5.7 Route Page
-![7](https://user-images.githubusercontent.com/101476251/210654802-75bdd2f3-c36a-4331-ae1d-8dc7d2e3bb0b.JPG)
+### 2.5.6 Search Page
+![avm](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/71767fcb-c55a-4716-8e88-836dca43f96f)
+![armada](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/e956c585-700d-4ca7-9047-ebfd2650756d)
 
-### 2.5.8 Rating Page
-![8](https://user-images.githubusercontent.com/101476251/210654863-9413d0cc-e363-4787-a99f-1595f1f20f0c.JPG)
+### 2.5.7 Profile Setup Page
+![profile](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/5e434782-8bf1-4b8d-9244-f1d44859bd54)
+
+
+### 2.5.8 Choose Trip Mode Page
+
+
+### 2.5.9 Rating && Comment Page
+
 
 ***
-![toplu1](https://user-images.githubusercontent.com/101476251/210654887-d865e9be-f4df-421f-aca5-fabd3df8081a.JPG)
 
-![toplu2](https://user-images.githubusercontent.com/101476251/210654897-92e50f04-71e6-4ba8-88ce-30896746f5e5.JPG)
-![toplu3](https://user-images.githubusercontent.com/101476251/210654920-8616ba3d-814a-4736-91bc-a3b10c23a1d4.JPG)
