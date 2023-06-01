@@ -56,7 +56,7 @@ Smart Trip Application is a user friendly mobile application designed to make yo
 
 ## 1.4. Motivation
 
-As travelers, we often find ourselves in unfamiliar places and in need of essential services such as restrooms or places to eat. However, locating these services can be time-consuming and stressful, especially when we are in a hurry or have specific needs. That's where our smart trip application comes in. By using our app, users can easily plan their trips and locate essential services along the way, saving time and hassle. With the ability to customize their trips based on their needs, our app helps users make the most of their travels and enjoy a smoother, more convenient experience. Whether you're a frequent traveler or just embarking on a one-time journey, our smart trip app is the perfect companion to help you navigate your way.
+As users, we often find ourselves in unfamiliar places and need basic services such as toilets or places to eat. However, finding the best of these services can be time-consuming and stressful, especially when we are in a hurry or have special needs. This is where our smart travel app comes into play. Using our app, users can easily plan their trips and find essential services along the way, saving time and hassle. Our application, which offers the opportunity to customize according to the needs of the users, is the biggest source of motivation for us, the project developers, for the users to benefit from and see the cleanest facilities, and thus to create a happy user policy.
 
 ##  2. DESIGN APPROACH
 
