@@ -7,7 +7,7 @@
 
 > > 1.4 [Map](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-5-search-facility)
 
-> > 1.5 [Search Facility]![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/ac736069-6de5-4955-a0ff-3cb5cca810d8)
+> > 1.5 [Search Facility]
 
 > > 1.6 [Select Facility](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-6-facility-details-page)
 
@@ -49,7 +49,7 @@ From this page where the user has seen the Google Maps map, they will be able to
 ## Step-5: Search Facility
 After the user writes the location to the search bar with the keyboard, he or she will see the facilities (toilet and shopping mall) within 1 km of this location.
 
-![search](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/16b39f05-2342-419a-86ce-1a0f7ebaa7ad)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/548ffd59-6c96-42b7-906e-4450cc94705e)
 
 ## Step-5: Select Facility
 A marker is created by pressing one of the facilities listed as a result of the search and selecting it. The user can clearly see where the facility location is. After that, the user presses on the marker, making sure to select the location she wants to go and rate. 
