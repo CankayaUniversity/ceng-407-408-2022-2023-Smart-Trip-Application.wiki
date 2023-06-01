@@ -99,12 +99,6 @@ This system consists of a mobile application and this mobile application will be
 - User can see nearby toilets and their reviews.
 - User can rate the toilets they have used.
 
-###  2.3.2 Admin
-- Admin must have an Internet and mobile phone.
-- Admin can edit/delete reviews.
-- Admin must have a browser on a PC or similar smart device.
-- Admin must have the required computer skills.
-
 ## 2.4. General Constraints and Assumptions
 ###  2.4.1 Constraints
 The system interface limits the mobile application to the GPS navigation system within the mobile phone. Another limitation of the application is the Internet connection. It is essential that there be an Internet connection for the application to run because it retrieves data from the database over the Internet. The user needs register in the system and complete the registration form in order to use the application and rate the restrooms.
