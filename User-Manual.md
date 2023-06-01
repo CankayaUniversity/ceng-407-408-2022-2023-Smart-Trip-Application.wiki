@@ -32,16 +32,11 @@ After the user writes the location to the search bar with the keyboard, he or sh
 ![search](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/16b39f05-2342-419a-86ce-1a0f7ebaa7ad)
 
 ## Step-5: Select Facility
-A marker is created by pressing one of the facilities listed as a result of the search and selecting it.
+A marker is created by pressing one of the facilities listed as a result of the search and selecting it. The user can clearly see where the facility location is. After that, the user presses on the marker, making sure to select the location she wants to go and rate. 
 
 ![Screenshot 2023-06-01 040053](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/47370059-c660-45b0-bd0a-7e4d173f7daa)
 
-## Step-6: Making sure of the facility selection
-The user presses on the marker, making sure to select the location she wants to go and rate. The user can clearly see where the facility location is.
-
-![Screenshot 2023-06-01 040053](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/2a3a8f42-df3d-47cf-b4d9-2fda76bdb37d)
-
-## Step-7: Facility Details Page
-## Step-8: Rate and Review the Facility
-## Step-9: Filtering
-## Step-10: Profile Setup Page
+## Step-6: Facility Details Page
+## Step-7: Rate and Review the Facility
+## Step-8: Filtering
+## Step-9: Profile Setup Page
