@@ -1,0 +1,47 @@
+# 1 USER MANUAL
+
+## Step-1: Home Page
+If the user is not registered with the application, they click on the sign up page, and if they are registered, they press on the login page button to go to the relevant page.
+
+![Web capture_1-6-2023_3472_localhost](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/cf96d67b-090e-4b45-aa83-bc018f678b05)
+
+
+***
+
+## Step-2: Sign-Up
+The user is directed to this page after clicking the sign up button on the home page. After filling in the required information from the user, the user presses the finalize button and now has an account. The user registers to the system by entering their username, e-mail and password information. If the user wishes, they will be able to log into the system with their Google account. They can also access the login page from this page if they have an account.
+
+![sign up](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/b72a5797-388c-4d30-b920-da0ec4c2f8d7)
+
+
+***
+
+## Step-3: Login
+On this page, if the user has a Smart Trip account that s/he has created before, s/he can log in by pressing the login button. If no mail or password is entered yet, an error is given that it must be filled.
+
+![Web capture_1-6-2023_34711_localhost](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/fd55e393-4a56-4318-b117-5fc480dfcccf)
+
+## Step-4: Map
+From this page where the user has seen the Google Maps map, they will be able to see and use the filtering, navigation, profile setup and search bar.
+
+![tab2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/40e18a5d-ffdd-4364-832a-534f7c069d5d)
+
+## Step-5: Search Facility
+After the user writes the location to the search bar with the keyboard, he or she will see the facilities (toilet and shopping mall) within 1 km of this location.
+
+![search](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/16b39f05-2342-419a-86ce-1a0f7ebaa7ad)
+
+## Step-5: Select Facility
+A marker is created by pressing one of the facilities listed as a result of the search and selecting it.
+
+![Screenshot 2023-06-01 040053](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/47370059-c660-45b0-bd0a-7e4d173f7daa)
+
+## Step-6: Making sure of the facility selection
+The user presses on the marker, making sure to select the location she wants to go and rate. The user can clearly see where the facility location is.
+
+![Screenshot 2023-06-01 040053](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/2a3a8f42-df3d-47cf-b4d9-2fda76bdb37d)
+
+## Step-7: Facility Details Page
+## Step-8: Rate and Review the Facility
+## Step-9: Filtering
+## Step-10: Profile Setup Page
