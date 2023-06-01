@@ -63,5 +63,10 @@ On this page, the user can scroll up and down to see the comments, how many aver
 ![Web capture_1-6-2023_161651_localhost](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/7e29c141-ea70-4199-a0f8-d1b9b5912016)
 
 ## Step-7: Rate and Review the Facility
+
+The user, by scrolling up and down, selects the closest comments from the comments defined by default in the system, adds his/her comment, by pressing the number of stars that he/she wants to give out of 5 stars, he/she can update his/her information by selecting the rates and the features (toilet, disabled, babycare, mosque) of the disaster he/she wants to rate.
+
+![Web capture_1-6-2023_3259_localhost](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/21428634-0e85-4e4d-8e05-4d6584108743)
+
 ## Step-8: Filter Facilities
 ## Step-9: Profile Setup Page
