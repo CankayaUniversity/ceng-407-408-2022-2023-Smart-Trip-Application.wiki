@@ -18,7 +18,6 @@
 > > 1.9 [Profile Setup Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-9-profile-setup-page)
 
 
-https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-5-select-facility
 # 1 USER MANUAL
 
 ## Step-1: Home Page
