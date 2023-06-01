@@ -170,7 +170,7 @@ IOS and Android based mobile devices must have an internet connection in order f
 
 3.2.2.5 Authentication
 
-![uc-6](https://user-images.githubusercontent.com/79934790/207991938-3673a61d-444e-4cfc-94b3-1bca31a8de72.PNG)
+![authentication](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/7848baf4-6a2c-4ea9-8dd9-47bb75ee6f47)
 
 3.2.2.6 Check Location Permission
 
