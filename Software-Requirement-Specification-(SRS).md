@@ -5,25 +5,15 @@
 
 > 1.1 Purpose
 
-> 1.2 Scope of Project
-
-> 1.3 Definitions, acronyms, and abbreviations
-
-> 1.4 References
-
-> 1.5 Overview of the Document
-
->2. OVERALL DESCRIPTION
+>2. GENERAL DESCRIPTION
 
 > 2.1 Product perspective
 
-> 2.2 Product functions
+> 2.2 Glossary
 
 > 2.3 User characteristics
 
-> 2.4 Constraints
-
-> 2.5 Assumptions and dependencies
+> 2.4 General Constraints and Assumptions
 
 >3. REQUIREMENT SPECIFICATION 
 
@@ -47,21 +37,29 @@
 
 > 3.2.2.2 Login
 
-> 3.2.2.3 Forgot Password
+> 3.2.2.3 Enable Location
 
-> 3.2.2.4 Enable Location
+> 3.2.2.4 Start Trip
 
-> 3.2.2.5 Start Trip
+> 3.2.2.5 Authentication
 
-> 3.2.2.6 Authentication
+> 3.2.2.6 Check Location Permission
 
-> 3.2.2.7 Check Location Permission
+> 3.2.2.7 Add Rating
 
-> 3.2.2.8 Add Rating
+> 3.2.2.8 Update Rating
 
-> 3.2.2.9 Update Rating
+> 3.2.2.9 Show Location
 
-> 3.2.2.10 Show Location
+> 3.2.2.10 Add Location
+
+> 3.2.2.11 Search Location
+
+>  3.3 NON-FUNCTİONAL REQUİREMENTS
+
+> 3.3.1 Performance Requirements
+
+> 3.3.2 Software Quality Attributes
 
 ***
 ## 1. INTRODUCTION
