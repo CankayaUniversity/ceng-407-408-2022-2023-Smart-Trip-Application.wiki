@@ -160,9 +160,12 @@ This section of the system design includes the system's architectural design, th
 
 
 ### 2.5.8 Choose Trip Mode Page
+![trip](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/b5ca1dc2-ae6b-46fe-93a7-3bfd8876969f)
+
 
 
 ### 2.5.9 Rating && Comment Page
+
 
 
 ***
