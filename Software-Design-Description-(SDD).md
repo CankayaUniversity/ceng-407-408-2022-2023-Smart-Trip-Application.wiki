@@ -111,51 +111,24 @@ This section of the system design includes the system's architectural design, th
 
 ##  2.4 Sequence Diagrams
 
-### 2.4.1 Register
+### 2.4.1 Sign up
 
-![reg](https://user-images.githubusercontent.com/110225035/210086627-b1488ecb-84f6-429d-8042-7946987a677c.png)
-> Figure 2.4.1.1 Register
+![signup](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/1c82e38d-2cc9-4517-919e-b1da77405b23)
+> Figure 2.4.1.1 Sign up
 
-### 2.4.2 Sign In
+### 2.4.2 Login
+![login](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/895579a5-b8a3-4140-8423-c4a2d79d802c)
+> Figure 2.4.2.1 Login
 
-![sign in](https://user-images.githubusercontent.com/110225035/210086667-2fac111f-769b-4e15-8c12-29403451a2e5.png)
-> Figure 2.4.2.1 Sign In
+### 2.4.3 Enable Location
 
-### 2.4.3 Forgot Password
+![enable](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/48fb3b5c-3294-40bb-8d28-2f9862e959b6)
+> Figure 2.4.3.1 Enable Location, Start Navigation
 
-![seqforgotpass](https://user-images.githubusercontent.com/110225035/210086864-0d9ac23d-dbeb-4f1c-9258-5c0e7a62c019.png)
-> Figure 2.4.3.1 Forgot Password
-
-### 2.4.4 Enable Location
-
-![Untitled](https://user-images.githubusercontent.com/101476251/210114915-a4f2aa97-3fb6-46de-ac97-19176464650a.jpg)
-
-> Figure 2.4.4.1 Enable Location, Start Trip
-
-### 2.4.5 Add Rating
-
-![sequence](https://user-images.githubusercontent.com/79934790/210092649-bc086423-f710-4820-b67a-5dec155824fd.PNG)
-> Figure 2.4.5.1 Add Rating, Update Rating
-
-### 2.4.6 Suggest Location
-
-![image](https://user-images.githubusercontent.com/57957472/210412110-78e5a6a8-b52d-43d9-af8c-533e0deb90ce.png)
-> Figure 2.4.6.1 Suggest Location
-
-### 2.4.7 Check Location Suggestion
-
-![image](https://user-images.githubusercontent.com/57957472/210431664-ac095e14-fde6-42b0-a240-d99ae87c8da8.png)
-> Figure 2.4.7.1 Check Location Suggestion
-
-### 2.4.8 Add Location
-
-![image](https://user-images.githubusercontent.com/57957472/210591009-1373ee47-c0f9-46bd-8498-75a5fbb6678c.png)
-> Figure 2.4.8.1 Add Location
-
-### 2.4.9 Search Location
+### 2.4.4 Search Location
 
 ![image](https://user-images.githubusercontent.com/57957472/210678306-a8924132-2a5e-4fd1-8bbf-17f71291943c.png)
-> Figure 2.4.9.1 Add Location
+> Figure 2.4.4.1 Search Location , Start Trip Mode
 
 ##  2.5 User Interface Design
 ### 2.5.1 Sign-in Page
