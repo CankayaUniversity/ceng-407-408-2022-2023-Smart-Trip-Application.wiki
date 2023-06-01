@@ -57,6 +57,11 @@ A marker is created by pressing one of the facilities listed as a result of the 
 ![Screenshot 2023-06-01 040053](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/47370059-c660-45b0-bd0a-7e4d173f7daa)
 
 ## Step-6: Facility Details Page
+
+On this page, the user can scroll up and down to see the comments, how many average ratings they have and what content they have according to their needs (toilet, disabled, babycare, mosque)
+
+![Web capture_1-6-2023_161651_localhost](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/7e29c141-ea70-4199-a0f8-d1b9b5912016)
+
 ## Step-7: Rate and Review the Facility
 ## Step-8: Filter Facilities
 ## Step-9: Profile Setup Page
