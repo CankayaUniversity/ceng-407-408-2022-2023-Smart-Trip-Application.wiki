@@ -1,6 +1,16 @@
-> 1. [USER MANUAL](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#USER-MANUAL)
+> 1. [USER MANUAL](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#1-user-manual)
 > > 1.1 [Home Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-1-home-page)
+> > 1.2 [Sign Up](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-2-sign-up)
+> > 1.3 [Login](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-3-login)
+> > 1.4 [Map](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-5-search-facility)
+> > 1.5 [Search Facility](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-5-search-facility)
+> > 1.6 [Select Facility](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-6-facility-details-page)
+> > 1.7 [Rate and Review the Facility](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-7-rate-and-review-the-facility)
+> > 1.8 [Filter Facilities](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-7-rate-and-review-the-facility)
+> > 1.9 [Profile Setup Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-9-profile-setup-page)
 
+
+https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-5-select-facility
 # 1 USER MANUAL
 
 ## Step-1: Home Page
@@ -11,7 +21,7 @@ If the user is not registered with the application, they click on the sign up pa
 
 ***
 
-## Step-2: Sign-Up
+## Step-2: Sign Up
 The user is directed to this page after clicking the sign up button on the home page. After filling in the required information from the user, the user presses the finalize button and now has an account. The user registers to the system by entering their username, e-mail and password information. If the user wishes, they will be able to log into the system with their Google account. They can also access the login page from this page if they have an account.
 
 ![sign up](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/b72a5797-388c-4d30-b920-da0ec4c2f8d7)
