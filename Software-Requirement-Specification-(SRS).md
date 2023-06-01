@@ -186,23 +186,15 @@ IOS and Android based mobile devices must have an internet connection in order f
 
 3.2.2.9 Show Location
 
-![uc-10](https://user-images.githubusercontent.com/79934790/207992044-b607ab9f-c9db-436b-92b5-629f4768062d.PNG)
+![showLocation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/45f468e2-b9d2-4f05-b695-fc4244cb565d)
 
-3.2.2.10 Suggest Location
+3.2.2.10 Add Location
 
-![image](https://user-images.githubusercontent.com/57957472/208136645-707b8aa5-3f43-4cd7-8193-ab4cf6d03971.png)
+![addLocation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/a57dd600-26c2-4b13-ad19-78e96ff2080d)
 
-3.2.2.11 Check Location Suggestion
+3.2.2.11 Search Location 
 
-![image](https://user-images.githubusercontent.com/57957472/208136542-d300c1ff-d5f2-4a5f-8d76-40be21cf03f6.png)
-
-3.2.2.12 Add Location
-
-![image](https://user-images.githubusercontent.com/57957472/208136393-d28a7858-1b6e-4068-b3bb-cf3fc33f6e05.png)
-
-3.2.2.13 Search Location
-
-![image](https://user-images.githubusercontent.com/57957472/210110001-eca919fe-63c0-42ef-b918-ca392cb80204.png)
+![searchLocation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/b981d944-f5be-45d4-8c21-baf836dd5b72)
 
 ***
 ## 3.3 Non-Functional Requirements
