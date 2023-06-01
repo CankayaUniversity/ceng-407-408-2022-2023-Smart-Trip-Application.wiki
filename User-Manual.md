@@ -65,15 +65,11 @@ If the user is not registered with the application, they click on the sign up pa
 ![Web capture_1-6-2023_3472_localhost](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/cf96d67b-090e-4b45-aa83-bc018f678b05)
 
 
-***
-
 ## Step-2: Sign Up
 The user is directed to this page after clicking the sign up button on the home page. After filling in the required information from the user, the user presses the finalize button and now has an account. The user registers to the system by entering their username, e-mail and password information. If the user wishes, they will be able to log into the system with their Google account. They can also access the login page from this page if they have an account.
 
 ![sign up](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/b72a5797-388c-4d30-b920-da0ec4c2f8d7)
 
-
-***
 
 ## Step-3: Login
 On this page, if the user has a Smart Trip account that s/he has created before, s/he can log in by pressing the login button. If no mail or password is entered yet, an error is given that it must be filled.
