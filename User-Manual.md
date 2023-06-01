@@ -45,11 +45,11 @@
 
 ## If necessary, do not forget to update these dependencies below
 
-`$ npm i ngx-star-rating –force
+`$ npm i ngx-star-rating –force`
 
-$ npm install --save @ionic-native/geolocation –force
+`$ npm install --save @ionic-native/geolocation –force`
 
-$ ./gradlew shadowJar`
+`$ ./gradlew shadowJar`
 
 ## Step-1: Home Page
 If the user is not registered with the application, they click on the sign up page, and if they are registered, they press on the login page button to go to the relevant page.
