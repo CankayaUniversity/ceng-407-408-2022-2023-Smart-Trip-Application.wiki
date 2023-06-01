@@ -97,20 +97,20 @@ A marker is created by pressing one of the facilities listed as a result of the 
 
 ## Step-6: Facility Details Page
 
-On this page, the user can scroll up and down to see the comments, how many average ratings they have and what content they have according to their needs (toilet, disabled, babycare, mosque)
+On this page, the user can scroll up and down to see the comments, how many average ratings they have and what content they have according to their needs (toilet, disabled, baby care, mosque)
 
 ![Web capture_1-6-2023_161651_localhost](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/7e29c141-ea70-4199-a0f8-d1b9b5912016)
 
 ## Step-7: Rate and Review the Facility
 
-The user, by scrolling up and down, selects the closest comments from the comments defined by default in the system, adds his/her comment, by pressing the number of stars that he/she wants to give out of 5 stars, he/she can update his/her information by selecting the rates and the features (toilet, disabled, babycare, mosque) of the disaster he/she wants to rate.
+The user, by scrolling up and down, selects the closest comments from the comments defined by default in the system, adds his/her comment, by pressing the number of stars that he/she wants to give out of 5 stars, he/she can update his/her information by selecting the rates and the features (toilet, disabled, baby care, mosque) of the disaster he/she wants to rate.
 
 ![Web capture_1-6-2023_32541_localhost](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/eee4bf62-ecae-453f-bb99-39f40f5a12e3)
 
 
 ## Step-8: Filter Facilities
 
-
+According to the needs of toilet, disabled, baby care and mosque, the user sees the facilities that have these features as a list in the menu that will come from the side, by choosing from the buttons, and selects that location by clicking. In addition, the user, by pressing the show closest button, sees the facilities near his/her own as listed and makes the selection from the menu that will appear under the search bar.
 
 ## Step-9: Profile Setup Page
 
