@@ -70,4 +70,10 @@ The user, by scrolling up and down, selects the closest comments from the commen
 
 
 ## Step-8: Filter Facilities
+
+
+
 ## Step-9: Profile Setup Page
+
+By pressing the change avatar button, the user will be able to select the photo that comes randomly from the 5 photos registered in the system as the profile photo. By pressing the Confirm button, it allows the change to be saved. It logs out of the system by pressing the logout button.
+
