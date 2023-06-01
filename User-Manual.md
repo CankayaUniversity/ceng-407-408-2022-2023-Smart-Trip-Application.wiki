@@ -1,6 +1,6 @@
 > 1. [USER MANUAL](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#1-user-manual)
 
-> [Getting Started]()
+> [Getting Started](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#getting-started)
 
 > > 1.1 [Home Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-1-home-page)
 
