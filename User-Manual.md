@@ -1,12 +1,20 @@
 > 1. [USER MANUAL](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#1-user-manual)
 > > 1.1 [Home Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-1-home-page)
+
 > > 1.2 [Sign Up](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-2-sign-up)
+
 > > 1.3 [Login](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-3-login)
+
 > > 1.4 [Map](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-5-search-facility)
+
 > > 1.5 [Search Facility](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-5-search-facility)
+
 > > 1.6 [Select Facility](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-6-facility-details-page)
+
 > > 1.7 [Rate and Review the Facility](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-7-rate-and-review-the-facility)
+
 > > 1.8 [Filter Facilities](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-7-rate-and-review-the-facility)
+
 > > 1.9 [Profile Setup Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual#step-9-profile-setup-page)
 
 
@@ -51,5 +59,5 @@ A marker is created by pressing one of the facilities listed as a result of the 
 
 ## Step-6: Facility Details Page
 ## Step-7: Rate and Review the Facility
-## Step-8: Filtering
+## Step-8: Filter Facilities
 ## Step-9: Profile Setup Page
