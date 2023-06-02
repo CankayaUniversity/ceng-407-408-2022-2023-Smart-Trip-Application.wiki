@@ -116,3 +116,9 @@ By pressing the change avatar button, the user will be able to select the photo 
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/bff40c40-25db-4a1b-b5c4-bc20abcf75dd)
 
+## Step-10: Navigation
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/72d36655-d559-409d-8fc7-302df2a3fb7f)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/fafdc763-768d-48a1-bf36-c09edc277402)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/f49570d3-205a-4d59-8c16-31c46129394c)
+
