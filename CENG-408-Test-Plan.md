@@ -96,7 +96,8 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 ![rsac01](https://user-images.githubusercontent.com/79934790/233738251-8c644cfb-e36a-4e85-84f8-d03dbf600ba8.PNG)
 
 ## 6.11 SU.SU.01
-![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/610883e7-1326-4f33-bfb2-200f84c740c8)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/7d851634-e6bb-4b73-973e-16493eebbbdc)
+
 
 
 
