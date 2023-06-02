@@ -15,7 +15,7 @@ This test plan document includes test cases for Sign-Up, Log-In, Allowing Camera
 
 This is the page that the user will encounter when entering the application for the first time. This page is the page where the user will log in or be directed to the sign-up screen if s/he is not registered.
 
-## 2.2 Log In (LI)
+## 2.2 Login (LI)
 
 Users enter their email and password. After clicking the log-in button, it redirects to the homepage.
 
