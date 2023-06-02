@@ -60,18 +60,21 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 
 # 5.Test Cases
 
-## 5.1 Login Part
-![loginpart](https://user-images.githubusercontent.com/79934790/233727198-d9c44fde-eb48-4354-b797-adf362576f5f.PNG)
+## 5.1 Open Page
+![openPage](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/9a4316b9-4565-4abe-86e3-aa3bac509446)
+
+## 5.2 Login Part
+![loginPart](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/98281874-bf20-40ba-bc7a-8244e23a7ceb)
 
 # 6.Detailed Test Cases
 
-## 6.1 LG.US.01
-![lgus01](https://user-images.githubusercontent.com/79934790/233738080-1c952495-448f-45a9-8911-c066f7b3c7b8.PNG)
+## 6.1 OP.US.01
+![opus01](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/a230770d-8e4e-4fab-8ccd-ef7450f345ae)
 
-## 6.2 LG.US.02
-![lgus02](https://user-images.githubusercontent.com/79934790/233738150-192338bb-e522-41cc-b561-ad64a97dc6ef.PNG)
+## 6.2 OP.US.02
+![opus02](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/899b6f2a-c30b-4b4e-9a50-a50fce206636)
 
-## 6.3 LG.US.03
+## 6.3 LG.US.01
 ![lgus03](https://user-images.githubusercontent.com/79934790/233738210-85891b4f-5095-489a-a635-d570e7cefb7d.PNG)
 
 ## 6.4 RS.AR.01
