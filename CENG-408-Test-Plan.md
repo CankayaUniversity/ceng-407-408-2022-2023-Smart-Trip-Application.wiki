@@ -117,4 +117,4 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/460aa54e-0992-4894-a5b5-8d171eff1668)
 
 ## 6.17 HP.FT.01
-![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/5979276e-920f-444f-81d2-d307095ab382)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/904cbcc2-17fc-4c16-822a-9972febd61dd)
