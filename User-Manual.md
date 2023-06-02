@@ -118,7 +118,9 @@ By pressing the change avatar button, the user will be able to select the photo 
 
 ## Step-10: Navigation
 
+When the user presses the navigation button in the middle of the submenu of the Map page, if the location has not been selected yet, the error message will appear as in the first picture, and if the user has chosen, the selected location information is sent to Google Map and Start Trip, that is, navigation starts.
+
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/72d36655-d559-409d-8fc7-302df2a3fb7f)
-![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/fafdc763-768d-48a1-bf36-c09edc277402)
-![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/f49570d3-205a-4d59-8c16-31c46129394c)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/c3dee732-bcc3-4894-9934-fb937f777458)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/88c43fd5-9b1f-426e-85c3-f6055cc97825)
 
