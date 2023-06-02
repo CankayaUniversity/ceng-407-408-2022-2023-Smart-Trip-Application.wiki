@@ -108,7 +108,11 @@ The user, by scrolling up and down, selects the closest comments from the commen
 
 According to the needs of toilet, disabled, baby care and mosque, the user sees the facilities that have these features as a list in the menu that will come from the side, by choosing from the buttons, and selects that location by clicking. In addition, the user, by pressing the show closest button, sees the facilities near his/her own as listed and makes the selection from the menu that will appear under the search bar.
 
+![Web capture_2-6-2023_3936_localhost](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/3ea78530-9f7e-4172-8c9e-cac7ec6c380a)
+
 ## Step-9: Profile Setup Page
 
 By pressing the change avatar button, the user will be able to select the photo that comes randomly from the 5 photos registered in the system as the profile photo. By pressing the Confirm button, the user ensures that the change they have made is saved. The user logs out of the system by pressing the Logout button.
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/bff40c40-25db-4a1b-b5c4-bc20abcf75dd)
 
