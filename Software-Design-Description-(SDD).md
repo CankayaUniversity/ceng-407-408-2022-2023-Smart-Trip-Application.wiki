@@ -76,16 +76,17 @@ This section of the system design includes the system's architectural design, th
 
 ### 2.3.1 Sign Up 
 
-![login](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/0fe7b8ee-993d-4391-8f4d-5e1393751650)
+![signup](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/5cbc4b9f-f648-47d8-810d-db05c72325d0)
 > Figure 2.3.1.1 Sign up
 
-### 2.3.2 Sign In 
+### 2.3.2 Login
 
-![sign-in](https://user-images.githubusercontent.com/110225035/210086080-cfdb39be-0fd2-4b53-a92b-f83992e9cad6.png)
-> Figure 2.3.2.1 Sign In, Authentication, Forgot Password
+![login](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/5d7b74d0-e052-49b7-a869-d2a5d8a131ae)
+> Figure 2.3.2.1 Login, Authentication
 
 ### 2.2.3 Start Trip
-![activity vpd](https://user-images.githubusercontent.com/101476251/210104842-5dc3874b-8464-4d4d-a761-aaf7335561d1.jpg)
+
+![startTrip](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/2743160b-9285-496b-9b31-7a3adf960a84)
 > Figure 2.3.3.1 Enable Location, Start Trip
 
 ### 2.3.4 Add Rating
@@ -93,21 +94,15 @@ This section of the system design includes the system's architectural design, th
 ![addRating-updateRating](https://user-images.githubusercontent.com/79934790/210092535-57781d4f-0184-4ad0-9b1b-6f3fb160ad7d.PNG)
 > Figure 2.3.4.1 Add Rating, Update Rating
 
-### 2.3.5 Suggest Location
-![image](https://user-images.githubusercontent.com/57957472/210110684-7a71709d-db15-4d69-9797-b0384204a0e9.png)
-> Figure 2.3.5.1 Suggest Location
+### 2.3.5 Add Location
 
-### 2.3.6 Check Location Suggestion
-![image](https://user-images.githubusercontent.com/57957472/210110692-6c836879-b415-42a6-9138-ad7253421209.png)
-> Figure 2.2.6.1 Check Location Suggestion
+![addLocation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/0c132a5d-9265-431f-8c7a-5510e5ec5878)
+> Figure 2.3.5.1 Add Location
 
-### 2.3.7 Add Location
-![image](https://user-images.githubusercontent.com/57957472/210110810-d243ac95-c568-4678-b217-d5dda176e042.png)
-> Figure 2.3.7.1 Add Location
+### 2.3.6 Search Location
 
-### 2.3.8 Search Location
-![image](https://user-images.githubusercontent.com/57957472/210110821-315895a6-ea71-4f11-b24b-adfae5c0faf1.png)
-> Figure 2.3.8.1 Search Location
+![searchLocation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/d893482f-72a8-43d2-bf34-b866caaf5741)
+> Figure 2.2.6.1 Search Location
 
 ##  2.4 Sequence Diagrams
 
