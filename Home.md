@@ -25,6 +25,7 @@
 > * [Project Web Page](https://ysenasimay.wixsite.com/smart-trip)
 > * [407 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/CENG-407-Project-Presentation)
 > * [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/CENG-408-Test-Plan)
+> * [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual)
 
 ***
 
