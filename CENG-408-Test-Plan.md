@@ -75,33 +75,48 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 ![opus02](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/899b6f2a-c30b-4b4e-9a50-a50fce206636)
 
 ## 6.3 LG.US.01
-![lgus03](https://user-images.githubusercontent.com/79934790/233738210-85891b4f-5095-489a-a635-d570e7cefb7d.PNG)
+![lgus01](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/1de0fd09-86e0-45ad-a203-4b15e255399d)
 
-## 6.4 RS.AR.01
+## 6.4 LG.US.02
+![lgus02](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/74d0a915-2c65-42af-8db7-c2e3848a1a0d)
+
+## 6.5 LG.US.03
+![lgus03](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/b0d5fae8-4f31-4f32-9a83-fcc81ad48ccf)
+
+## 6.6 LG.US.04
+![lgus04](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/d155a4ff-e7fc-4469-be9c-bfc4a8c4fe45)
+
+## 6.7 LG.US.05
+![lgus05](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/56a3a281-34db-4ea7-b4d4-ae773f363412)
+
+## 6.8 LG.US.06
+![lgus06](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/e7d1ec1d-d63a-4632-b9d8-5f6981001c0c)
+
+## 6.9 RS.AR.01
 ![image](https://user-images.githubusercontent.com/110225035/230508414-7c33e140-9525-45fe-860a-8fbe513e9c33.png)
 
-## 6.5 RS.SR.01
+## 6.10 RS.SR.01
 ![image](https://user-images.githubusercontent.com/110225035/230506010-f884da36-5da0-411d-9c3d-614e320567f3.png)
 
-## 6.6 RS.DF.01
+## 6.11 RS.DF.01
 ![Capture](https://user-images.githubusercontent.com/101476251/230518114-db882818-3369-46df-8e4c-d9251aaa3d27.JPG)
 
-## 6.7 RS.DR.01
+## 6.12 RS.DR.01
 ![Capture2](https://user-images.githubusercontent.com/101476251/230732218-b373abc5-e10e-4ddf-a644-9f32529796c5.JPG)
 
-## 6.8 RS.AL.01
+## 6.13 RS.AL.01
 ![image](https://user-images.githubusercontent.com/57957472/233717875-fbf2342e-36b4-42dd-b84c-0ebb475ad1a3.png)
 
-## 6.9 RS.CL.01
+## 6.14 RS.CL.01
 ![image](https://user-images.githubusercontent.com/57957472/233719161-d6d014d6-820c-4509-a68f-f11950170a62.png)
 
-## 6.10 RS.AC.01
+## 6.15 RS.AC.01
 ![rsac01](https://user-images.githubusercontent.com/79934790/233738251-8c644cfb-e36a-4e85-84f8-d03dbf600ba8.PNG)
 
-## 6.11 SU.SU.01
+## 6.16 SU.SU.01
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/7d851634-e6bb-4b73-973e-16493eebbbdc)
 
-## 6.12 PS.PS.01
+## 6.17 PS.PS.01
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/460aa54e-0992-4894-a5b5-8d171eff1668)
 
 
