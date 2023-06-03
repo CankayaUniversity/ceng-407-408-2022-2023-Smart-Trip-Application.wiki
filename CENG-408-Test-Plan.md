@@ -77,6 +77,8 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 ## 5.3 Sign Up
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/d4c489d3-67b3-4324-9792-9d34b35cb79a)
 
+## 5.4 Home Page
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/2eedbaa4-48e6-4c2e-9c44-bd95194faec9)
 
 # 6.Detailed Test Cases
 
