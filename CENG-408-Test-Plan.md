@@ -31,7 +31,7 @@ Users rate the facilities out of 5 stars. These scores are kept and updated by t
 
 It includes the features that the user wants to be in the location they go to (shopping mall, babysitting place, disabled toilet, etc.). The user clicks on the desired filtering feature or features and selects the save button. The eligible ones are then listed.
 
-## 2.6 Write Review (WR)
+## 2.6 Add Review (AR)
 
 Users review the facility they have visited by clicking the review section.
 
@@ -41,15 +41,23 @@ The reviews and ratings can be accessed by clicking the show reviews button.
 
 ## 2.8 Allow Location (AL)
 
-The app must access the user's location. Users allow the application to use location services. This can be undone in the settings page.
+App must access user location. Users allows application to use location services. This can be undone in settings page.
 
 ## 2.9 Check Location (CL)
 
-The location of the user must be viewable and consistent on the map.
+Location of user must be viewable and consistent on the map.
 
 ## 2.10 Allow Camera (AC)
 
 The application can access its camera and photo gallery depending on the user's request. This can be reverted from the settings page.
+
+## 2.11 Profile Setup (PS)
+
+Users can change their profile photo and can log out from the profile setup page.
+
+## 2.13 Home Page (HP)
+
+Homepage includes the main functionalities in the program. Viewing map, searching facility, routing, writing reviews/rating and profile setup button are functionalities of the home page.
 
 # 3. Features not to be tested
 
@@ -93,33 +101,28 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 ![lgus06](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/e7d1ec1d-d63a-4632-b9d8-5f6981001c0c)
 
 ## 6.9 RS.AR.01
-![add_rating](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/4b2224cc-bb80-4c2b-bbe4-e7d186faa7f7)
+![image](https://user-images.githubusercontent.com/110225035/230508414-7c33e140-9525-45fe-860a-8fbe513e9c33.png)
 
-## 6.10 RS.WR.01
+## 6.10 RS.SR.01
+![image](https://user-images.githubusercontent.com/110225035/230506010-f884da36-5da0-411d-9c3d-614e320567f3.png)
 
-![write_review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/d3845ceb-363a-452b-92f8-4ef3220425da)
-
-## 6.11 RS.SR.01
-![Facility_review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/95a8e9d7-e312-467a-8d35-5f857c77f525)
-
-
-## 6.12 RS.DF.01
+## 6.11 RS.DF.01
 ![Capture](https://user-images.githubusercontent.com/101476251/230518114-db882818-3369-46df-8e4c-d9251aaa3d27.JPG)
 
-## 6.13 RS.DR.01
+## 6.12 RS.DR.01
 ![Capture2](https://user-images.githubusercontent.com/101476251/230732218-b373abc5-e10e-4ddf-a644-9f32529796c5.JPG)
 
-## 6.14 RS.AL.01
+## 6.13 RS.AL.01
 ![image](https://user-images.githubusercontent.com/57957472/233717875-fbf2342e-36b4-42dd-b84c-0ebb475ad1a3.png)
 
-## 6.15 RS.CL.01
+## 6.14 RS.CL.01
 ![image](https://user-images.githubusercontent.com/57957472/233719161-d6d014d6-820c-4509-a68f-f11950170a62.png)
 
-## 6.16 SU.SU.01
+## 6.15 SU.SU.01
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/7d851634-e6bb-4b73-973e-16493eebbbdc)
 
-## 6.17 PS.PS.01
+## 6.16 PS.PS.01
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/460aa54e-0992-4894-a5b5-8d171eff1668)
 
-## 6.18 HP.FT.01
+## 6.17 HP.FT.01
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/904cbcc2-17fc-4c16-822a-9972febd61dd)
