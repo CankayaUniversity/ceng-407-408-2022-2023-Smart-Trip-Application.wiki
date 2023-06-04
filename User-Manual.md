@@ -111,6 +111,9 @@ According to the needs of toilet, disabled, baby care and mosque, the user sees 
 
 ![Web capture_2-6-2023_3936_localhost](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/3ea78530-9f7e-4172-8c9e-cac7ec6c380a)
 
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/110225035/0644f6ea-cc06-4864-9740-e67ccbc38b0c)
+
+
 ## Step-9: Profile Setup Page
 
 By pressing the change avatar button, the user will be able to select the photo that comes randomly from the 5 photos registered in the system as the profile photo. By pressing the Confirm button, the user ensures that the change they have made is saved. The user logs out of the system by pressing the Logout button.
