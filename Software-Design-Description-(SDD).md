@@ -128,9 +128,9 @@ This section of the system design includes the system's architectural design, th
 ![image](https://user-images.githubusercontent.com/57957472/210678306-a8924132-2a5e-4fd1-8bbf-17f71291943c.png)
 > Figure 2.4.4.1 Search Location , Start Trip Mode
 
-##  2.5 Database Design
+## 2.5 Database Design
 
-###2.5.1 AWS Overview
+### 2.5.1 AWS Overview
 While considering the choice of a database solution for our application, it is crucial for us to evaluate various factors to ensure optimal performance, scalability, and ease of management. In the case of our application, AWS DynamoDB emerges as a compelling choice due to its unique features and benefits considering all the options.
 
 AWS DynamoDB is a fully managed NoSQL database service provided by Amazon Web Services (AWS). It offers a highly scalable, flexible, and performant solution for storing and retrieving data. Here are the reasons why DynamoDB is a favorable option for our application:
@@ -150,14 +150,14 @@ Security: DynamoDB offers robust security features to protect our data. It suppo
 Integration with AWS Ecosystem: DynamoDB seamlessly integrates with other AWS services, forming a powerful ecosystem for building scalable and efficient applications. Integration with services like AWS Lambda enables us to create serverless architectures, where we can trigger application logic based on data changes in DynamoDB. This synergy allows us to leverage AWS's vast array of services to build comprehensive and efficient solutions.
 
 
-###2.5.2 Database Table
+### 2.5.2 Database Table
 
 In Amazon Web Services (AWS), a DynamoDB table is a core component of the fully managed NoSQL database service. It stores data as items, each uniquely identified by a primary key consisting of a partition key and an optional sort key. Tables are schema-less and can handle any amount of data with fast and predictable performance. The ID refers to the primary key attribute(s) that uniquely identify items within the table. It is used to access and manage individual items, allowing efficient querying and data retrieval. DynamoDB also provides options for secondary indexes, allowing additional querying flexibility. We are recording users and facilities in one table in our application.
 
-
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/2c465266-ec3f-4033-a221-d6ace8abb8d7)
 Figure : Smart Trip Application DynamoDB(AWS) Database Table
 
-###2.5.3 Conclusion
+### 2.5.3 Conclusion
 Overall, AWS DynamoDB was an optimal choice for us because it offers a highly scalable, flexible, and fully managed NoSQL database service with strong performance, global availability, security, and seamless integration with other AWS services. These factors make it an optimal choice for building our app that requires high scalability, low latency, and flexible data models while minimizing operational overhead.
 
 
