@@ -132,11 +132,13 @@ This section of the system design includes the system's architectural design, th
 
 
 ### 2.5.2 Sign up Page
-![sign up](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/7cbec1c0-6332-4b11-9252-d1524ab816dc)
+![sign_up](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/07f54ae3-1c59-43de-acff-2f10a1865dd3)
+
 
 
 ### 2.5.3 Login Page
-![loginn](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/0073eea1-19f5-48b0-9e24-6479a5ef7328)
+![login](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/7103fd4d-06f0-4d79-8c5c-27337324fe44)
+
 
 
 ### 2.5.4 General Map Page
@@ -145,6 +147,7 @@ This section of the system design includes the system's architectural design, th
 
 ### 2.5.5 Choose Facilities Page
 ![near](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/13603900-b159-4f04-8f0d-787afc1aeb84)
+![filter](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/0842c1aa-88a3-474b-867e-2f38008131d8)
 
 
 
