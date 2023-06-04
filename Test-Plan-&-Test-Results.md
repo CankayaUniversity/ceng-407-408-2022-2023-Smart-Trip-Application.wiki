@@ -80,37 +80,6 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 ## 5.4 Home Page
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/2eedbaa4-48e6-4c2e-9c44-bd95194faec9)
 
-# 6.Detailed Test Cases
-
-## 6.1 OP.US.01
-![opus01](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/a230770d-8e4e-4fab-8ccd-ef7450f345ae)
-
-## 6.2 OP.US.02
-![opus02](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/899b6f2a-c30b-4b4e-9a50-a50fce206636)
-
-## 6.3 LG.US.01
-![lgus01](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/1de0fd09-86e0-45ad-a203-4b15e255399d)
-
-## 6.4 LG.US.02
-![lgus02](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/74d0a915-2c65-42af-8db7-c2e3848a1a0d)
-
-## 6.5 LG.US.03
-![lgus03](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/b0d5fae8-4f31-4f32-9a83-fcc81ad48ccf)
-
-## 6.6 LG.US.04
-![lgus04](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/d155a4ff-e7fc-4469-be9c-bfc4a8c4fe45)
-
-## 6.7 LG.US.05
-![lgus05](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/56a3a281-34db-4ea7-b4d4-ae773f363412)
-
-## 6.8 LG.US.06
-![lgus06](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/79934790/e7d1ec1d-d63a-4632-b9d8-5f6981001c0c)
-
-## 6.9 RS.AR.01
-![image](https://user-images.githubusercontent.com/110225035/230508414-7c33e140-9525-45fe-860a-8fbe513e9c33.png)
-
-## 6.10 RS.SR.01
-![image](https://user-images.githubusercontent.com/110225035/230506010-f884da36-5da0-411d-9c3d-614e320567f3.png)
 
 ## 6.11 RS.DF.01
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/cb974baa-e422-4c8e-b8d4-163c99a6b0bd)
