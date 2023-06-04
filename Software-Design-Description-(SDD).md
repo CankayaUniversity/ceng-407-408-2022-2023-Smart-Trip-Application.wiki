@@ -69,7 +69,8 @@ This section of the system design includes the system's architectural design, th
 
 ## 2.2 Data Flow Diagram
 
-![dfd diagram2](https://user-images.githubusercontent.com/79934790/210856516-2a4386d7-bb8f-4491-b76e-6714940725ca.png)
+![data_flow](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/a5fea869-85b0-44f7-a0bf-bd34363a4d88)
+
 > Figure 2.2.1 Data Flow Diagram
 
 ##  2.3 Activity Diagrams
