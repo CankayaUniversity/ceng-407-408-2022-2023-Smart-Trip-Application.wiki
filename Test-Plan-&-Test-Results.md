@@ -93,7 +93,7 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 ## 6.14 RS.CL.01
 ![image](https://user-images.githubusercontent.com/57957472/233719161-d6d014d6-820c-4509-a68f-f11950170a62.png)
 
-## 6.15 SU.SU.01
+## 6.15 UO.SU.01
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/51929b5e-408b-40e7-b1a3-d61e2d6c50f6)
 
 ## 6.16 PS.PS.01
