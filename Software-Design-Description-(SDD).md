@@ -63,8 +63,8 @@ As users, we often find ourselves in unfamiliar places and need basic services s
 This section of the system design includes the system's architectural design, the definition of the problem, the technologies used, user interface design. It also includes diagrams such as Class Diagram, Activity Diagram, Sequence Diagram and Data Flow Diagram.
 
 ##  2.1 Class Diagram
+![class_diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/928f5e74-5589-4f40-9caf-9c9b589c3940)
 
-![classdiagram](https://user-images.githubusercontent.com/79934790/210638624-58fa8447-9b2c-4930-af25-7c1766e66bad.png)
 > Figure 2.1.1 Class Diagram
 
 ## 2.2 Data Flow Diagram
@@ -161,6 +161,7 @@ This section of the system design includes the system's architectural design, th
 
 
 ### 2.5.9 Rating && Comment Page
+![rating comment](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/81bdc330-b887-43d6-a173-5d15c67fab93)
 
 
 
