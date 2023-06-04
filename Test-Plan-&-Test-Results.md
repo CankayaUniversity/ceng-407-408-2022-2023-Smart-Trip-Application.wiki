@@ -113,7 +113,7 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 ![image](https://user-images.githubusercontent.com/110225035/230506010-f884da36-5da0-411d-9c3d-614e320567f3.png)
 
 ## 6.11 RS.DF.01
-![Capture](https://user-images.githubusercontent.com/101476251/230518114-db882818-3369-46df-8e4c-d9251aaa3d27.JPG)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/57957472/cb974baa-e422-4c8e-b8d4-163c99a6b0bd)
 
 ## 6.12 RS.DR.01
 ![Capture2](https://user-images.githubusercontent.com/101476251/230732218-b373abc5-e10e-4ddf-a644-9f32529796c5.JPG)
