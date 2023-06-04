@@ -21,7 +21,9 @@
 
 > 2.4 Sequence Diagrams
 
-> 2.5 User Interface Design
+> 2.5 Database Design
+
+> 2.6 User Interface Design
 
 
 ***
@@ -126,46 +128,79 @@ This section of the system design includes the system's architectural design, th
 ![image](https://user-images.githubusercontent.com/57957472/210678306-a8924132-2a5e-4fd1-8bbf-17f71291943c.png)
 > Figure 2.4.4.1 Search Location , Start Trip Mode
 
-##  2.5 User Interface Design
-### 2.5.1 Home Page
+##  2.5 Database Design
+
+###2.5.1 AWS Overview
+While considering the choice of a database solution for our application, it is crucial for us to evaluate various factors to ensure optimal performance, scalability, and ease of management. In the case of our application, AWS DynamoDB emerges as a compelling choice due to its unique features and benefits considering all the options.
+
+AWS DynamoDB is a fully managed NoSQL database service provided by Amazon Web Services (AWS). It offers a highly scalable, flexible, and performant solution for storing and retrieving data. Here are the reasons why DynamoDB is a favorable option for our application:
+
+Scalability: DynamoDB is designed to scale effortlessly. It can handle massive workloads and accommodate sudden spikes in traffic without compromising performance. As our application grows in terms of user base and data volume, DynamoDB can seamlessly scale to meet the demands, ensuring uninterrupted service availability.
+
+Performance: DynamoDB delivers exceptional performance with low-latency access to data. It employs distributed architecture and automatically manages data partitioning and load balancing behind the scenes. This distributed nature allows for high throughput and fast response times, enabling our application to deliver a smooth and responsive user experience.
+
+Fully Managed Service: DynamoDB eliminates the burden of database administration and infrastructure management. AWS takes care of all operational aspects such as provisioning, configuration, security, backups, and maintenance. This frees up our development team to focus on application logic and functionality rather than dealing with database management tasks.
+
+Flexible Data Model: DynamoDB's NoSQL nature provides flexibility in data modeling. It allows us to store and access data in a schema-less manner, accommodating evolving application requirements and varying data structures. This flexibility enables us to adapt and iterate on our data model as our application will evolve over time.
+
+Global Distribution and High Availability: DynamoDB supports multi-region replication, allowing us to replicate data across different geographic regions. This enables us to provide low-latency access to our users around the world and enhances the overall performance and reliability of our application. Additionally, DynamoDB's built-in redundancy and data replication across multiple availability zones within a region ensure high availability and data durability.
+
+Security: DynamoDB offers robust security features to protect our data. It supports encryption at rest and in transit, allowing us to maintain data confidentiality. With fine-grained access control through AWS Identity and Access Management (IAM), we can enforce data access policies and limit privileges to authorized entities. DynamoDB is also compliant with various industry regulations, helping us meet data privacy and compliance requirements.
+
+Integration with AWS Ecosystem: DynamoDB seamlessly integrates with other AWS services, forming a powerful ecosystem for building scalable and efficient applications. Integration with services like AWS Lambda enables us to create serverless architectures, where we can trigger application logic based on data changes in DynamoDB. This synergy allows us to leverage AWS's vast array of services to build comprehensive and efficient solutions.
+
+
+###2.5.2 Database Table
+
+In Amazon Web Services (AWS), a DynamoDB table is a core component of the fully managed NoSQL database service. It stores data as items, each uniquely identified by a primary key consisting of a partition key and an optional sort key. Tables are schema-less and can handle any amount of data with fast and predictable performance. The ID refers to the primary key attribute(s) that uniquely identify items within the table. It is used to access and manage individual items, allowing efficient querying and data retrieval. DynamoDB also provides options for secondary indexes, allowing additional querying flexibility. We are recording users and facilities in one table in our application.
+
+
+Figure : Smart Trip Application DynamoDB(AWS) Database Table
+
+###2.5.3 Conclusion
+Overall, AWS DynamoDB was an optimal choice for us because it offers a highly scalable, flexible, and fully managed NoSQL database service with strong performance, global availability, security, and seamless integration with other AWS services. These factors make it an optimal choice for building our app that requires high scalability, low latency, and flexible data models while minimizing operational overhead.
+
+
+##  2.6 User Interface Design
+### 2.6.1 Home Page
 ![home](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/bd332c12-d4ac-4c49-ae4c-dedcac7f390e)
 
 
-### 2.5.2 Sign up Page
+### 2.6.2 Sign up Page
 ![sign_up](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/07f54ae3-1c59-43de-acff-2f10a1865dd3)
 
 
 
-### 2.5.3 Login Page
+### 2.6.3 Login Page
 ![login](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/7103fd4d-06f0-4d79-8c5c-27337324fe44)
 
 
 
-### 2.5.4 General Map Page
+### 2.6.4 General Map Page
 ![map](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/b108ddd8-839d-42b1-bcfc-0fdd599a4d32)
 
 
-### 2.5.5 Choose Facilities Page
+### 2.6.5 Choose Facilities Page
 ![near](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/13603900-b159-4f04-8f0d-787afc1aeb84)
 ![filter](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/0842c1aa-88a3-474b-867e-2f38008131d8)
 
 
 
 
-### 2.5.6 Search Page
+### 2.6.6 Search Page
 ![avm](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/71767fcb-c55a-4716-8e88-836dca43f96f)
 ![armada](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/e956c585-700d-4ca7-9047-ebfd2650756d)
 
-### 2.5.7 Profile Setup Page
+### 2.6.7 Profile Setup Page
 ![profile](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/5e434782-8bf1-4b8d-9244-f1d44859bd54)
 
 
-### 2.5.8 Choose Trip Mode Page
+### 2.6.8 Choose Trip Mode Page
 ![trip](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/b5ca1dc2-ae6b-46fe-93a7-3bfd8876969f)
 
 
 
-### 2.5.9 Rating && Comment Page
+### 2.6.9 Rating && Comment Page
 ![rating comment](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/assets/101476251/81bdc330-b887-43d6-a173-5d15c67fab93)
 
 
