@@ -24,7 +24,7 @@
 > * [407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/CENG-407-Project-Report)
 > * [407 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/CENG-407-Project-Presentation)
 > * [408 Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/CENG-408-Work-Plan)
-> * [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/Test-Plan-&-Test-Results)
+> * [Test Plan & Results](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/Test-Plan-&-Test-Results)
 > * [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/User-Manual)
 > * [408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/CENG-408-Project-Report)
 > * [408 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Smart-Trip-Application/wiki/CENG-408-Project-Presentation)
